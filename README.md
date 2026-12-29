@@ -1,8 +1,8 @@
 # UIT University — Software Engineering Study Resources
 
-A public, open-access archive of UIT University Software Engineering study material (lecture slides, lab manuals, code, past notes, assignments, and textbooks) covering **Semesters 1–5**.
+A public, open-access archive of UIT University Software Engineering study material (lecture slides, lab manuals, code, past notes, assignments, and textbooks) covering **Semesters 1–5** plus selected **6th Semester** lab submissions.
 
-> **Scope:** Semesters 1 through 5 are included. **6th Semester** and **FYP** are intentionally omitted for now.
+> **Scope:** Semesters 1 through 5 from Google Drive are included, along with merged 6th Semester `SC&D` lab submissions (`MuziCodes/sdc-labs`). Remaining 6th Semester Drive materials and **FYP** are omitted for now.
 > **Original Google Drive Folder:** [Study Material on Google Drive](https://drive.google.com/drive/folders/1sXlR9PtsB-c4fALzomXNNjcmiEtYf0oZ)
 
 **Repository Summary:** 908 files uploaded directly (1501.3 MB) + 3 files over 100 MB linked via `.link.txt` documents.
@@ -59,6 +59,11 @@ A public, open-access archive of UIT University Software Engineering study mater
 - [Probability & Statstics](./5th%20Semester%20%2826%20Spring%29/Probability%20%26%20Statstics) (3 files)
 - [SDA](./5th%20Semester%20%2826%20Spring%29/SDA) (31 files)
 - [SEE](./5th%20Semester%20%2826%20Spring%29/SEE) (42 files)
+
+### [6th Semester (26 Fall)](./6th%20Semester%20%2826%20Fall%29)
+*Merged lab submissions*
+
+- [SC&D — Lab (Labs 01–11)](./6th%20Semester%20%2826%20Fall%29/SC%26D/Lab) (64 files, merged from `MuziCodes/sdc-labs`)
 
 ## Large Files Linked Externally (`.link.txt`)
 
