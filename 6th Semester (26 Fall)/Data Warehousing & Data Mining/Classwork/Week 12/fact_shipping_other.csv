@@ -1,0 +1,1729 @@
+branch_code,product_code,product_name,month_key,units_shipped
+BR-01,101,Television,1,88
+BR-01,101,Television,2,97
+BR-01,101,Television,3,103
+BR-01,101,Television,4,94
+BR-01,101,Television,5,102
+BR-01,101,Television,6,95
+BR-01,101,Television,7,92
+BR-01,101,Television,8,109
+BR-01,101,Television,9,111
+BR-01,101,Television,10,114
+BR-01,101,Television,11,104
+BR-01,101,Television,12,135
+BR-01,101,Television,13,84
+BR-01,101,Television,14,95
+BR-01,101,Television,15,105
+BR-01,101,Television,16,98
+BR-01,101,Television,17,118
+BR-01,101,Television,18,117
+BR-01,101,Television,19,126
+BR-01,101,Television,20,122
+BR-01,101,Television,21,98
+BR-01,101,Television,22,99
+BR-01,101,Television,23,136
+BR-01,101,Television,24,146
+BR-01,102,Loud Speaker,1,68
+BR-01,102,Loud Speaker,2,59
+BR-01,102,Loud Speaker,3,69
+BR-01,102,Loud Speaker,4,80
+BR-01,102,Loud Speaker,5,69
+BR-01,102,Loud Speaker,6,84
+BR-01,102,Loud Speaker,7,73
+BR-01,102,Loud Speaker,8,87
+BR-01,102,Loud Speaker,9,70
+BR-01,102,Loud Speaker,10,76
+BR-01,102,Loud Speaker,11,93
+BR-01,102,Loud Speaker,12,101
+BR-01,102,Loud Speaker,13,76
+BR-01,102,Loud Speaker,14,76
+BR-01,102,Loud Speaker,15,77
+BR-01,102,Loud Speaker,16,80
+BR-01,102,Loud Speaker,17,84
+BR-01,102,Loud Speaker,18,74
+BR-01,102,Loud Speaker,19,78
+BR-01,102,Loud Speaker,20,82
+BR-01,102,Loud Speaker,21,80
+BR-01,102,Loud Speaker,22,79
+BR-01,102,Loud Speaker,23,108
+BR-01,102,Loud Speaker,24,107
+BR-01,103,Mobile,1,153
+BR-01,103,Mobile,2,153
+BR-01,103,Mobile,3,139
+BR-01,103,Mobile,4,169
+BR-01,103,Mobile,5,183
+BR-01,103,Mobile,6,157
+BR-01,103,Mobile,7,204
+BR-01,103,Mobile,8,164
+BR-01,103,Mobile,9,159
+BR-01,103,Mobile,10,171
+BR-01,103,Mobile,11,224
+BR-01,103,Mobile,12,219
+BR-01,103,Mobile,13,138
+BR-01,103,Mobile,14,150
+BR-01,103,Mobile,15,179
+BR-01,103,Mobile,16,192
+BR-01,103,Mobile,17,158
+BR-01,103,Mobile,18,159
+BR-01,103,Mobile,19,176
+BR-01,103,Mobile,20,175
+BR-01,103,Mobile,21,203
+BR-01,103,Mobile,22,163
+BR-01,103,Mobile,23,216
+BR-01,103,Mobile,24,236
+BR-01,104,Tab,1,64
+BR-01,104,Tab,2,69
+BR-01,104,Tab,3,71
+BR-01,104,Tab,4,79
+BR-01,104,Tab,5,65
+BR-01,104,Tab,6,68
+BR-01,104,Tab,7,76
+BR-01,104,Tab,8,69
+BR-01,104,Tab,9,82
+BR-01,104,Tab,10,81
+BR-01,104,Tab,11,80
+BR-01,104,Tab,12,117
+BR-01,104,Tab,13,71
+BR-01,104,Tab,14,75
+BR-01,104,Tab,15,80
+BR-01,104,Tab,16,89
+BR-01,104,Tab,17,73
+BR-01,104,Tab,18,94
+BR-01,104,Tab,19,82
+BR-01,104,Tab,20,82
+BR-01,104,Tab,21,79
+BR-01,104,Tab,22,89
+BR-01,104,Tab,23,97
+BR-01,104,Tab,24,108
+BR-01,105,Notebook,1,103
+BR-01,105,Notebook,2,107
+BR-01,105,Notebook,3,104
+BR-01,105,Notebook,4,127
+BR-01,105,Notebook,5,126
+BR-01,105,Notebook,6,126
+BR-01,105,Notebook,7,138
+BR-01,105,Notebook,8,126
+BR-01,105,Notebook,9,121
+BR-01,105,Notebook,10,150
+BR-01,105,Notebook,11,139
+BR-01,105,Notebook,12,158
+BR-01,105,Notebook,13,125
+BR-01,105,Notebook,14,136
+BR-01,105,Notebook,15,130
+BR-01,105,Notebook,16,128
+BR-01,105,Notebook,17,133
+BR-01,105,Notebook,18,155
+BR-01,105,Notebook,19,138
+BR-01,105,Notebook,20,149
+BR-01,105,Notebook,21,144
+BR-01,105,Notebook,22,138
+BR-01,105,Notebook,23,162
+BR-01,105,Notebook,24,169
+BR-01,106,Screen,1,81
+BR-01,106,Screen,2,84
+BR-01,106,Screen,3,87
+BR-01,106,Screen,4,98
+BR-01,106,Screen,5,84
+BR-01,106,Screen,6,90
+BR-01,106,Screen,7,97
+BR-01,106,Screen,8,97
+BR-01,106,Screen,9,81
+BR-01,106,Screen,10,103
+BR-01,106,Screen,11,103
+BR-01,106,Screen,12,127
+BR-01,106,Screen,13,92
+BR-01,106,Screen,14,95
+BR-01,106,Screen,15,89
+BR-01,106,Screen,16,98
+BR-01,106,Screen,17,103
+BR-01,106,Screen,18,96
+BR-01,106,Screen,19,95
+BR-01,106,Screen,20,97
+BR-01,106,Screen,21,105
+BR-01,106,Screen,22,101
+BR-01,106,Screen,23,104
+BR-01,106,Screen,24,138
+BR-01,107,Digital Cam,1,53
+BR-01,107,Digital Cam,2,52
+BR-01,107,Digital Cam,3,58
+BR-01,107,Digital Cam,4,64
+BR-01,107,Digital Cam,5,66
+BR-01,107,Digital Cam,6,62
+BR-01,107,Digital Cam,7,61
+BR-01,107,Digital Cam,8,67
+BR-01,107,Digital Cam,9,54
+BR-01,107,Digital Cam,10,54
+BR-01,107,Digital Cam,11,67
+BR-01,107,Digital Cam,12,82
+BR-01,107,Digital Cam,13,60
+BR-01,107,Digital Cam,14,62
+BR-01,107,Digital Cam,15,56
+BR-01,107,Digital Cam,16,68
+BR-01,107,Digital Cam,17,61
+BR-01,107,Digital Cam,18,62
+BR-01,107,Digital Cam,19,64
+BR-01,107,Digital Cam,20,77
+BR-01,107,Digital Cam,21,61
+BR-01,107,Digital Cam,22,71
+BR-01,107,Digital Cam,23,76
+BR-01,107,Digital Cam,24,92
+BR-01,108,Smart Alarm,1,44
+BR-01,108,Smart Alarm,2,45
+BR-01,108,Smart Alarm,3,45
+BR-01,108,Smart Alarm,4,53
+BR-01,108,Smart Alarm,5,42
+BR-01,108,Smart Alarm,6,51
+BR-01,108,Smart Alarm,7,52
+BR-01,108,Smart Alarm,8,52
+BR-01,108,Smart Alarm,9,46
+BR-01,108,Smart Alarm,10,55
+BR-01,108,Smart Alarm,11,58
+BR-01,108,Smart Alarm,12,65
+BR-01,108,Smart Alarm,13,47
+BR-01,108,Smart Alarm,14,44
+BR-01,108,Smart Alarm,15,52
+BR-01,108,Smart Alarm,16,49
+BR-01,108,Smart Alarm,17,43
+BR-01,108,Smart Alarm,18,53
+BR-01,108,Smart Alarm,19,57
+BR-01,108,Smart Alarm,20,53
+BR-01,108,Smart Alarm,21,55
+BR-01,108,Smart Alarm,22,53
+BR-01,108,Smart Alarm,23,59
+BR-01,108,Smart Alarm,24,72
+BR-02,101,Television,1,116
+BR-02,101,Television,2,119
+BR-02,101,Television,3,109
+BR-02,101,Television,4,134
+BR-02,101,Television,5,121
+BR-02,101,Television,6,133
+BR-02,101,Television,7,140
+BR-02,101,Television,8,126
+BR-02,101,Television,9,142
+BR-02,101,Television,10,148
+BR-02,101,Television,11,173
+BR-02,101,Television,12,210
+BR-02,101,Television,13,131
+BR-02,101,Television,14,113
+BR-02,101,Television,15,125
+BR-02,101,Television,16,158
+BR-02,101,Television,17,129
+BR-02,101,Television,18,129
+BR-02,101,Television,19,173
+BR-02,101,Television,20,164
+BR-02,101,Television,21,140
+BR-02,101,Television,22,150
+BR-02,101,Television,23,171
+BR-02,101,Television,24,224
+BR-02,102,Loud Speaker,1,84
+BR-02,102,Loud Speaker,2,89
+BR-02,102,Loud Speaker,3,96
+BR-02,102,Loud Speaker,4,101
+BR-02,102,Loud Speaker,5,108
+BR-02,102,Loud Speaker,6,99
+BR-02,102,Loud Speaker,7,101
+BR-02,102,Loud Speaker,8,106
+BR-02,102,Loud Speaker,9,99
+BR-02,102,Loud Speaker,10,97
+BR-02,102,Loud Speaker,11,127
+BR-02,102,Loud Speaker,12,146
+BR-02,102,Loud Speaker,13,101
+BR-02,102,Loud Speaker,14,107
+BR-02,102,Loud Speaker,15,101
+BR-02,102,Loud Speaker,16,96
+BR-02,102,Loud Speaker,17,111
+BR-02,102,Loud Speaker,18,98
+BR-02,102,Loud Speaker,19,107
+BR-02,102,Loud Speaker,20,118
+BR-02,102,Loud Speaker,21,115
+BR-02,102,Loud Speaker,22,115
+BR-02,102,Loud Speaker,23,127
+BR-02,102,Loud Speaker,24,174
+BR-02,103,Mobile,1,211
+BR-02,103,Mobile,2,206
+BR-02,103,Mobile,3,203
+BR-02,103,Mobile,4,215
+BR-02,103,Mobile,5,246
+BR-02,103,Mobile,6,210
+BR-02,103,Mobile,7,252
+BR-02,103,Mobile,8,231
+BR-02,103,Mobile,9,197
+BR-02,103,Mobile,10,253
+BR-02,103,Mobile,11,230
+BR-02,103,Mobile,12,296
+BR-02,103,Mobile,13,219
+BR-02,103,Mobile,14,196
+BR-02,103,Mobile,15,262
+BR-02,103,Mobile,16,235
+BR-02,103,Mobile,17,240
+BR-02,103,Mobile,18,222
+BR-02,103,Mobile,19,248
+BR-02,103,Mobile,20,231
+BR-02,103,Mobile,21,241
+BR-02,103,Mobile,22,249
+BR-02,103,Mobile,23,308
+BR-02,103,Mobile,24,394
+BR-02,104,Tab,1,101
+BR-02,104,Tab,2,88
+BR-02,104,Tab,3,96
+BR-02,104,Tab,4,87
+BR-02,104,Tab,5,85
+BR-02,104,Tab,6,94
+BR-02,104,Tab,7,111
+BR-02,104,Tab,8,105
+BR-02,104,Tab,9,96
+BR-02,104,Tab,10,100
+BR-02,104,Tab,11,128
+BR-02,104,Tab,12,136
+BR-02,104,Tab,13,96
+BR-02,104,Tab,14,98
+BR-02,104,Tab,15,94
+BR-02,104,Tab,16,112
+BR-02,104,Tab,17,121
+BR-02,104,Tab,18,107
+BR-02,104,Tab,19,115
+BR-02,104,Tab,20,117
+BR-02,104,Tab,21,108
+BR-02,104,Tab,22,112
+BR-02,104,Tab,23,137
+BR-02,104,Tab,24,176
+BR-02,105,Notebook,1,149
+BR-02,105,Notebook,2,155
+BR-02,105,Notebook,3,162
+BR-02,105,Notebook,4,177
+BR-02,105,Notebook,5,180
+BR-02,105,Notebook,6,164
+BR-02,105,Notebook,7,183
+BR-02,105,Notebook,8,172
+BR-02,105,Notebook,9,188
+BR-02,105,Notebook,10,193
+BR-02,105,Notebook,11,192
+BR-02,105,Notebook,12,254
+BR-02,105,Notebook,13,149
+BR-02,105,Notebook,14,180
+BR-02,105,Notebook,15,190
+BR-02,105,Notebook,16,205
+BR-02,105,Notebook,17,174
+BR-02,105,Notebook,18,203
+BR-02,105,Notebook,19,169
+BR-02,105,Notebook,20,197
+BR-02,105,Notebook,21,196
+BR-02,105,Notebook,22,184
+BR-02,105,Notebook,23,185
+BR-02,105,Notebook,24,251
+BR-02,106,Screen,1,109
+BR-02,106,Screen,2,110
+BR-02,106,Screen,3,120
+BR-02,106,Screen,4,103
+BR-02,106,Screen,5,136
+BR-02,106,Screen,6,116
+BR-02,106,Screen,7,134
+BR-02,106,Screen,8,126
+BR-02,106,Screen,9,121
+BR-02,106,Screen,10,132
+BR-02,106,Screen,11,141
+BR-02,106,Screen,12,157
+BR-02,106,Screen,13,112
+BR-02,106,Screen,14,115
+BR-02,106,Screen,15,136
+BR-02,106,Screen,16,141
+BR-02,106,Screen,17,150
+BR-02,106,Screen,18,125
+BR-02,106,Screen,19,141
+BR-02,106,Screen,20,131
+BR-02,106,Screen,21,120
+BR-02,106,Screen,22,136
+BR-02,106,Screen,23,148
+BR-02,106,Screen,24,200
+BR-02,107,Digital Cam,1,77
+BR-02,107,Digital Cam,2,75
+BR-02,107,Digital Cam,3,82
+BR-02,107,Digital Cam,4,76
+BR-02,107,Digital Cam,5,80
+BR-02,107,Digital Cam,6,73
+BR-02,107,Digital Cam,7,85
+BR-02,107,Digital Cam,8,86
+BR-02,107,Digital Cam,9,69
+BR-02,107,Digital Cam,10,91
+BR-02,107,Digital Cam,11,107
+BR-02,107,Digital Cam,12,103
+BR-02,107,Digital Cam,13,82
+BR-02,107,Digital Cam,14,66
+BR-02,107,Digital Cam,15,81
+BR-02,107,Digital Cam,16,91
+BR-02,107,Digital Cam,17,90
+BR-02,107,Digital Cam,18,76
+BR-02,107,Digital Cam,19,90
+BR-02,107,Digital Cam,20,92
+BR-02,107,Digital Cam,21,77
+BR-02,107,Digital Cam,22,88
+BR-02,107,Digital Cam,23,104
+BR-02,107,Digital Cam,24,112
+BR-02,108,Smart Alarm,1,58
+BR-02,108,Smart Alarm,2,49
+BR-02,108,Smart Alarm,3,63
+BR-02,108,Smart Alarm,4,60
+BR-02,108,Smart Alarm,5,69
+BR-02,108,Smart Alarm,6,71
+BR-02,108,Smart Alarm,7,64
+BR-02,108,Smart Alarm,8,67
+BR-02,108,Smart Alarm,9,59
+BR-02,108,Smart Alarm,10,68
+BR-02,108,Smart Alarm,11,78
+BR-02,108,Smart Alarm,12,97
+BR-02,108,Smart Alarm,13,58
+BR-02,108,Smart Alarm,14,60
+BR-02,108,Smart Alarm,15,58
+BR-02,108,Smart Alarm,16,64
+BR-02,108,Smart Alarm,17,69
+BR-02,108,Smart Alarm,18,57
+BR-02,108,Smart Alarm,19,69
+BR-02,108,Smart Alarm,20,66
+BR-02,108,Smart Alarm,21,58
+BR-02,108,Smart Alarm,22,67
+BR-02,108,Smart Alarm,23,76
+BR-02,108,Smart Alarm,24,84
+BR-03,101,Television,1,74
+BR-03,101,Television,2,83
+BR-03,101,Television,3,74
+BR-03,101,Television,4,88
+BR-03,101,Television,5,80
+BR-03,101,Television,6,93
+BR-03,101,Television,7,85
+BR-03,101,Television,8,94
+BR-03,101,Television,9,90
+BR-03,101,Television,10,92
+BR-03,101,Television,11,96
+BR-03,101,Television,12,128
+BR-03,101,Television,13,87
+BR-03,101,Television,14,78
+BR-03,101,Television,15,88
+BR-03,101,Television,16,90
+BR-03,101,Television,17,97
+BR-03,101,Television,18,100
+BR-03,101,Television,19,102
+BR-03,101,Television,20,100
+BR-03,101,Television,21,109
+BR-03,101,Television,22,97
+BR-03,101,Television,23,116
+BR-03,101,Television,24,134
+BR-03,102,Loud Speaker,1,60
+BR-03,102,Loud Speaker,2,61
+BR-03,102,Loud Speaker,3,57
+BR-03,102,Loud Speaker,4,75
+BR-03,102,Loud Speaker,5,63
+BR-03,102,Loud Speaker,6,78
+BR-03,102,Loud Speaker,7,79
+BR-03,102,Loud Speaker,8,68
+BR-03,102,Loud Speaker,9,67
+BR-03,102,Loud Speaker,10,77
+BR-03,102,Loud Speaker,11,76
+BR-03,102,Loud Speaker,12,81
+BR-03,102,Loud Speaker,13,67
+BR-03,102,Loud Speaker,14,59
+BR-03,102,Loud Speaker,15,72
+BR-03,102,Loud Speaker,16,65
+BR-03,102,Loud Speaker,17,66
+BR-03,102,Loud Speaker,18,74
+BR-03,102,Loud Speaker,19,72
+BR-03,102,Loud Speaker,20,66
+BR-03,102,Loud Speaker,21,77
+BR-03,102,Loud Speaker,22,82
+BR-03,102,Loud Speaker,23,87
+BR-03,102,Loud Speaker,24,97
+BR-03,103,Mobile,1,136
+BR-03,103,Mobile,2,137
+BR-03,103,Mobile,3,136
+BR-03,103,Mobile,4,151
+BR-03,103,Mobile,5,133
+BR-03,103,Mobile,6,140
+BR-03,103,Mobile,7,154
+BR-03,103,Mobile,8,146
+BR-03,103,Mobile,9,158
+BR-03,103,Mobile,10,146
+BR-03,103,Mobile,11,186
+BR-03,103,Mobile,12,182
+BR-03,103,Mobile,13,142
+BR-03,103,Mobile,14,126
+BR-03,103,Mobile,15,153
+BR-03,103,Mobile,16,173
+BR-03,103,Mobile,17,186
+BR-03,103,Mobile,18,147
+BR-03,103,Mobile,19,160
+BR-03,103,Mobile,20,180
+BR-03,103,Mobile,21,156
+BR-03,103,Mobile,22,174
+BR-03,103,Mobile,23,199
+BR-03,103,Mobile,24,228
+BR-03,104,Tab,1,55
+BR-03,104,Tab,2,58
+BR-03,104,Tab,3,61
+BR-03,104,Tab,4,60
+BR-03,104,Tab,5,73
+BR-03,104,Tab,6,67
+BR-03,104,Tab,7,70
+BR-03,104,Tab,8,68
+BR-03,104,Tab,9,65
+BR-03,104,Tab,10,74
+BR-03,104,Tab,11,78
+BR-03,104,Tab,12,83
+BR-03,104,Tab,13,66
+BR-03,104,Tab,14,54
+BR-03,104,Tab,15,75
+BR-03,104,Tab,16,74
+BR-03,104,Tab,17,73
+BR-03,104,Tab,18,72
+BR-03,104,Tab,19,73
+BR-03,104,Tab,20,75
+BR-03,104,Tab,21,74
+BR-03,104,Tab,22,81
+BR-03,104,Tab,23,99
+BR-03,104,Tab,24,101
+BR-03,105,Notebook,1,92
+BR-03,105,Notebook,2,104
+BR-03,105,Notebook,3,117
+BR-03,105,Notebook,4,118
+BR-03,105,Notebook,5,109
+BR-03,105,Notebook,6,118
+BR-03,105,Notebook,7,129
+BR-03,105,Notebook,8,129
+BR-03,105,Notebook,9,113
+BR-03,105,Notebook,10,129
+BR-03,105,Notebook,11,134
+BR-03,105,Notebook,12,144
+BR-03,105,Notebook,13,114
+BR-03,105,Notebook,14,99
+BR-03,105,Notebook,15,111
+BR-03,105,Notebook,16,122
+BR-03,105,Notebook,17,111
+BR-03,105,Notebook,18,125
+BR-03,105,Notebook,19,129
+BR-03,105,Notebook,20,131
+BR-03,105,Notebook,21,119
+BR-03,105,Notebook,22,137
+BR-03,105,Notebook,23,157
+BR-03,105,Notebook,24,160
+BR-03,106,Screen,1,77
+BR-03,106,Screen,2,74
+BR-03,106,Screen,3,77
+BR-03,106,Screen,4,77
+BR-03,106,Screen,5,93
+BR-03,106,Screen,6,87
+BR-03,106,Screen,7,92
+BR-03,106,Screen,8,91
+BR-03,106,Screen,9,83
+BR-03,106,Screen,10,78
+BR-03,106,Screen,11,93
+BR-03,106,Screen,12,120
+BR-03,106,Screen,13,73
+BR-03,106,Screen,14,74
+BR-03,106,Screen,15,81
+BR-03,106,Screen,16,85
+BR-03,106,Screen,17,85
+BR-03,106,Screen,18,77
+BR-03,106,Screen,19,89
+BR-03,106,Screen,20,93
+BR-03,106,Screen,21,83
+BR-03,106,Screen,22,99
+BR-03,106,Screen,23,111
+BR-03,106,Screen,24,121
+BR-03,107,Digital Cam,1,54
+BR-03,107,Digital Cam,2,47
+BR-03,107,Digital Cam,3,53
+BR-03,107,Digital Cam,4,44
+BR-03,107,Digital Cam,5,51
+BR-03,107,Digital Cam,6,58
+BR-03,107,Digital Cam,7,49
+BR-03,107,Digital Cam,8,57
+BR-03,107,Digital Cam,9,51
+BR-03,107,Digital Cam,10,57
+BR-03,107,Digital Cam,11,58
+BR-03,107,Digital Cam,12,77
+BR-03,107,Digital Cam,13,49
+BR-03,107,Digital Cam,14,44
+BR-03,107,Digital Cam,15,54
+BR-03,107,Digital Cam,16,58
+BR-03,107,Digital Cam,17,60
+BR-03,107,Digital Cam,18,59
+BR-03,107,Digital Cam,19,59
+BR-03,107,Digital Cam,20,56
+BR-03,107,Digital Cam,21,55
+BR-03,107,Digital Cam,22,61
+BR-03,107,Digital Cam,23,61
+BR-03,107,Digital Cam,24,84
+BR-03,108,Smart Alarm,1,34
+BR-03,108,Smart Alarm,2,35
+BR-03,108,Smart Alarm,3,35
+BR-03,108,Smart Alarm,4,40
+BR-03,108,Smart Alarm,5,37
+BR-03,108,Smart Alarm,6,40
+BR-03,108,Smart Alarm,7,41
+BR-03,108,Smart Alarm,8,46
+BR-03,108,Smart Alarm,9,43
+BR-03,108,Smart Alarm,10,37
+BR-03,108,Smart Alarm,11,50
+BR-03,108,Smart Alarm,12,65
+BR-03,108,Smart Alarm,13,35
+BR-03,108,Smart Alarm,14,40
+BR-03,108,Smart Alarm,15,45
+BR-03,108,Smart Alarm,16,43
+BR-03,108,Smart Alarm,17,47
+BR-03,108,Smart Alarm,18,42
+BR-03,108,Smart Alarm,19,47
+BR-03,108,Smart Alarm,20,49
+BR-03,108,Smart Alarm,21,48
+BR-03,108,Smart Alarm,22,46
+BR-03,108,Smart Alarm,23,59
+BR-03,108,Smart Alarm,24,70
+BR-04,101,Television,1,160
+BR-04,101,Television,2,141
+BR-04,101,Television,3,160
+BR-04,101,Television,4,172
+BR-04,101,Television,5,150
+BR-04,101,Television,6,145
+BR-04,101,Television,7,176
+BR-04,101,Television,8,164
+BR-04,101,Television,9,167
+BR-04,101,Television,10,171
+BR-04,101,Television,11,182
+BR-04,101,Television,12,220
+BR-04,101,Television,13,158
+BR-04,101,Television,14,148
+BR-04,101,Television,15,182
+BR-04,101,Television,16,190
+BR-04,101,Television,17,187
+BR-04,101,Television,18,182
+BR-04,101,Television,19,202
+BR-04,101,Television,20,172
+BR-04,101,Television,21,155
+BR-04,101,Television,22,193
+BR-04,101,Television,23,216
+BR-04,101,Television,24,272
+BR-04,102,Loud Speaker,1,101
+BR-04,102,Loud Speaker,2,105
+BR-04,102,Loud Speaker,3,132
+BR-04,102,Loud Speaker,4,127
+BR-04,102,Loud Speaker,5,137
+BR-04,102,Loud Speaker,6,128
+BR-04,102,Loud Speaker,7,128
+BR-04,102,Loud Speaker,8,131
+BR-04,102,Loud Speaker,9,116
+BR-04,102,Loud Speaker,10,142
+BR-04,102,Loud Speaker,11,150
+BR-04,102,Loud Speaker,12,196
+BR-04,102,Loud Speaker,13,105
+BR-04,102,Loud Speaker,14,112
+BR-04,102,Loud Speaker,15,121
+BR-04,102,Loud Speaker,16,130
+BR-04,102,Loud Speaker,17,149
+BR-04,102,Loud Speaker,18,115
+BR-04,102,Loud Speaker,19,146
+BR-04,102,Loud Speaker,20,126
+BR-04,102,Loud Speaker,21,131
+BR-04,102,Loud Speaker,22,155
+BR-04,102,Loud Speaker,23,161
+BR-04,102,Loud Speaker,24,190
+BR-04,103,Mobile,1,232
+BR-04,103,Mobile,2,236
+BR-04,103,Mobile,3,235
+BR-04,103,Mobile,4,257
+BR-04,103,Mobile,5,282
+BR-04,103,Mobile,6,320
+BR-04,103,Mobile,7,282
+BR-04,103,Mobile,8,264
+BR-04,103,Mobile,9,304
+BR-04,103,Mobile,10,288
+BR-04,103,Mobile,11,332
+BR-04,103,Mobile,12,360
+BR-04,103,Mobile,13,275
+BR-04,103,Mobile,14,250
+BR-04,103,Mobile,15,324
+BR-04,103,Mobile,16,305
+BR-04,103,Mobile,17,329
+BR-04,103,Mobile,18,320
+BR-04,103,Mobile,19,283
+BR-04,103,Mobile,20,309
+BR-04,103,Mobile,21,315
+BR-04,103,Mobile,22,335
+BR-04,103,Mobile,23,328
+BR-04,103,Mobile,24,415
+BR-04,104,Tab,1,100
+BR-04,104,Tab,2,122
+BR-04,104,Tab,3,112
+BR-04,104,Tab,4,119
+BR-04,104,Tab,5,119
+BR-04,104,Tab,6,120
+BR-04,104,Tab,7,134
+BR-04,104,Tab,8,133
+BR-04,104,Tab,9,127
+BR-04,104,Tab,10,115
+BR-04,104,Tab,11,131
+BR-04,104,Tab,12,182
+BR-04,104,Tab,13,120
+BR-04,104,Tab,14,120
+BR-04,104,Tab,15,128
+BR-04,104,Tab,16,143
+BR-04,104,Tab,17,136
+BR-04,104,Tab,18,128
+BR-04,104,Tab,19,136
+BR-04,104,Tab,20,137
+BR-04,104,Tab,21,128
+BR-04,104,Tab,22,126
+BR-04,104,Tab,23,166
+BR-04,104,Tab,24,181
+BR-04,105,Notebook,1,194
+BR-04,105,Notebook,2,198
+BR-04,105,Notebook,3,202
+BR-04,105,Notebook,4,212
+BR-04,105,Notebook,5,228
+BR-04,105,Notebook,6,196
+BR-04,105,Notebook,7,196
+BR-04,105,Notebook,8,199
+BR-04,105,Notebook,9,230
+BR-04,105,Notebook,10,229
+BR-04,105,Notebook,11,219
+BR-04,105,Notebook,12,301
+BR-04,105,Notebook,13,189
+BR-04,105,Notebook,14,187
+BR-04,105,Notebook,15,213
+BR-04,105,Notebook,16,215
+BR-04,105,Notebook,17,226
+BR-04,105,Notebook,18,232
+BR-04,105,Notebook,19,246
+BR-04,105,Notebook,20,229
+BR-04,105,Notebook,21,254
+BR-04,105,Notebook,22,255
+BR-04,105,Notebook,23,238
+BR-04,105,Notebook,24,321
+BR-04,106,Screen,1,159
+BR-04,106,Screen,2,125
+BR-04,106,Screen,3,135
+BR-04,106,Screen,4,141
+BR-04,106,Screen,5,151
+BR-04,106,Screen,6,154
+BR-04,106,Screen,7,176
+BR-04,106,Screen,8,166
+BR-04,106,Screen,9,174
+BR-04,106,Screen,10,143
+BR-04,106,Screen,11,179
+BR-04,106,Screen,12,233
+BR-04,106,Screen,13,146
+BR-04,106,Screen,14,128
+BR-04,106,Screen,15,163
+BR-04,106,Screen,16,174
+BR-04,106,Screen,17,157
+BR-04,106,Screen,18,162
+BR-04,106,Screen,19,156
+BR-04,106,Screen,20,182
+BR-04,106,Screen,21,158
+BR-04,106,Screen,22,154
+BR-04,106,Screen,23,175
+BR-04,106,Screen,24,254
+BR-04,107,Digital Cam,1,83
+BR-04,107,Digital Cam,2,98
+BR-04,107,Digital Cam,3,87
+BR-04,107,Digital Cam,4,99
+BR-04,107,Digital Cam,5,110
+BR-04,107,Digital Cam,6,104
+BR-04,107,Digital Cam,7,99
+BR-04,107,Digital Cam,8,108
+BR-04,107,Digital Cam,9,103
+BR-04,107,Digital Cam,10,110
+BR-04,107,Digital Cam,11,133
+BR-04,107,Digital Cam,12,125
+BR-04,107,Digital Cam,13,104
+BR-04,107,Digital Cam,14,92
+BR-04,107,Digital Cam,15,108
+BR-04,107,Digital Cam,16,119
+BR-04,107,Digital Cam,17,115
+BR-04,107,Digital Cam,18,115
+BR-04,107,Digital Cam,19,129
+BR-04,107,Digital Cam,20,105
+BR-04,107,Digital Cam,21,99
+BR-04,107,Digital Cam,22,111
+BR-04,107,Digital Cam,23,144
+BR-04,107,Digital Cam,24,140
+BR-04,108,Smart Alarm,1,68
+BR-04,108,Smart Alarm,2,63
+BR-04,108,Smart Alarm,3,80
+BR-04,108,Smart Alarm,4,81
+BR-04,108,Smart Alarm,5,75
+BR-04,108,Smart Alarm,6,77
+BR-04,108,Smart Alarm,7,78
+BR-04,108,Smart Alarm,8,82
+BR-04,108,Smart Alarm,9,69
+BR-04,108,Smart Alarm,10,94
+BR-04,108,Smart Alarm,11,83
+BR-04,108,Smart Alarm,12,100
+BR-04,108,Smart Alarm,13,69
+BR-04,108,Smart Alarm,14,78
+BR-04,108,Smart Alarm,15,79
+BR-04,108,Smart Alarm,16,75
+BR-04,108,Smart Alarm,17,69
+BR-04,108,Smart Alarm,18,87
+BR-04,108,Smart Alarm,19,82
+BR-04,108,Smart Alarm,20,93
+BR-04,108,Smart Alarm,21,71
+BR-04,108,Smart Alarm,22,79
+BR-04,108,Smart Alarm,23,97
+BR-04,108,Smart Alarm,24,101
+BR-05,101,Television,1,107
+BR-05,101,Television,2,111
+BR-05,101,Television,3,125
+BR-05,101,Television,4,115
+BR-05,101,Television,5,119
+BR-05,101,Television,6,108
+BR-05,101,Television,7,113
+BR-05,101,Television,8,132
+BR-05,101,Television,9,114
+BR-05,101,Television,10,119
+BR-05,101,Television,11,167
+BR-05,101,Television,12,171
+BR-05,101,Television,13,118
+BR-05,101,Television,14,126
+BR-05,101,Television,15,143
+BR-05,101,Television,16,138
+BR-05,101,Television,17,143
+BR-05,101,Television,18,149
+BR-05,101,Television,19,147
+BR-05,101,Television,20,132
+BR-05,101,Television,21,118
+BR-05,101,Television,22,155
+BR-05,101,Television,23,164
+BR-05,101,Television,24,176
+BR-05,102,Loud Speaker,1,89
+BR-05,102,Loud Speaker,2,77
+BR-05,102,Loud Speaker,3,87
+BR-05,102,Loud Speaker,4,105
+BR-05,102,Loud Speaker,5,97
+BR-05,102,Loud Speaker,6,81
+BR-05,102,Loud Speaker,7,85
+BR-05,102,Loud Speaker,8,88
+BR-05,102,Loud Speaker,9,87
+BR-05,102,Loud Speaker,10,102
+BR-05,102,Loud Speaker,11,109
+BR-05,102,Loud Speaker,12,128
+BR-05,102,Loud Speaker,13,78
+BR-05,102,Loud Speaker,14,82
+BR-05,102,Loud Speaker,15,87
+BR-05,102,Loud Speaker,16,98
+BR-05,102,Loud Speaker,17,102
+BR-05,102,Loud Speaker,18,106
+BR-05,102,Loud Speaker,19,101
+BR-05,102,Loud Speaker,20,123
+BR-05,102,Loud Speaker,21,96
+BR-05,102,Loud Speaker,22,107
+BR-05,102,Loud Speaker,23,112
+BR-05,102,Loud Speaker,24,155
+BR-05,103,Mobile,1,165
+BR-05,103,Mobile,2,183
+BR-05,103,Mobile,3,213
+BR-05,103,Mobile,4,222
+BR-05,103,Mobile,5,183
+BR-05,103,Mobile,6,197
+BR-05,103,Mobile,7,223
+BR-05,103,Mobile,8,200
+BR-05,103,Mobile,9,206
+BR-05,103,Mobile,10,228
+BR-05,103,Mobile,11,265
+BR-05,103,Mobile,12,301
+BR-05,103,Mobile,13,220
+BR-05,103,Mobile,14,187
+BR-05,103,Mobile,15,208
+BR-05,103,Mobile,16,216
+BR-05,103,Mobile,17,251
+BR-05,103,Mobile,18,216
+BR-05,103,Mobile,19,258
+BR-05,103,Mobile,20,235
+BR-05,103,Mobile,21,235
+BR-05,103,Mobile,22,223
+BR-05,103,Mobile,23,244
+BR-05,103,Mobile,24,348
+BR-05,104,Tab,1,77
+BR-05,104,Tab,2,74
+BR-05,104,Tab,3,83
+BR-05,104,Tab,4,84
+BR-05,104,Tab,5,96
+BR-05,104,Tab,6,96
+BR-05,104,Tab,7,98
+BR-05,104,Tab,8,98
+BR-05,104,Tab,9,78
+BR-05,104,Tab,10,100
+BR-05,104,Tab,11,102
+BR-05,104,Tab,12,138
+BR-05,104,Tab,13,97
+BR-05,104,Tab,14,85
+BR-05,104,Tab,15,81
+BR-05,104,Tab,16,102
+BR-05,104,Tab,17,98
+BR-05,104,Tab,18,92
+BR-05,104,Tab,19,103
+BR-05,104,Tab,20,105
+BR-05,104,Tab,21,90
+BR-05,104,Tab,22,108
+BR-05,104,Tab,23,130
+BR-05,104,Tab,24,123
+BR-05,105,Notebook,1,151
+BR-05,105,Notebook,2,128
+BR-05,105,Notebook,3,153
+BR-05,105,Notebook,4,159
+BR-05,105,Notebook,5,142
+BR-05,105,Notebook,6,140
+BR-05,105,Notebook,7,155
+BR-05,105,Notebook,8,163
+BR-05,105,Notebook,9,145
+BR-05,105,Notebook,10,147
+BR-05,105,Notebook,11,183
+BR-05,105,Notebook,12,199
+BR-05,105,Notebook,13,156
+BR-05,105,Notebook,14,154
+BR-05,105,Notebook,15,175
+BR-05,105,Notebook,16,165
+BR-05,105,Notebook,17,174
+BR-05,105,Notebook,18,150
+BR-05,105,Notebook,19,159
+BR-05,105,Notebook,20,154
+BR-05,105,Notebook,21,176
+BR-05,105,Notebook,22,178
+BR-05,105,Notebook,23,197
+BR-05,105,Notebook,24,224
+BR-05,106,Screen,1,113
+BR-05,106,Screen,2,104
+BR-05,106,Screen,3,92
+BR-05,106,Screen,4,98
+BR-05,106,Screen,5,102
+BR-05,106,Screen,6,106
+BR-05,106,Screen,7,123
+BR-05,106,Screen,8,99
+BR-05,106,Screen,9,121
+BR-05,106,Screen,10,115
+BR-05,106,Screen,11,139
+BR-05,106,Screen,12,173
+BR-05,106,Screen,13,124
+BR-05,106,Screen,14,122
+BR-05,106,Screen,15,116
+BR-05,106,Screen,16,108
+BR-05,106,Screen,17,117
+BR-05,106,Screen,18,104
+BR-05,106,Screen,19,118
+BR-05,106,Screen,20,125
+BR-05,106,Screen,21,137
+BR-05,106,Screen,22,127
+BR-05,106,Screen,23,153
+BR-05,106,Screen,24,166
+BR-05,107,Digital Cam,1,60
+BR-05,107,Digital Cam,2,58
+BR-05,107,Digital Cam,3,61
+BR-05,107,Digital Cam,4,78
+BR-05,107,Digital Cam,5,61
+BR-05,107,Digital Cam,6,70
+BR-05,107,Digital Cam,7,70
+BR-05,107,Digital Cam,8,77
+BR-05,107,Digital Cam,9,71
+BR-05,107,Digital Cam,10,72
+BR-05,107,Digital Cam,11,80
+BR-05,107,Digital Cam,12,110
+BR-05,107,Digital Cam,13,74
+BR-05,107,Digital Cam,14,67
+BR-05,107,Digital Cam,15,72
+BR-05,107,Digital Cam,16,81
+BR-05,107,Digital Cam,17,75
+BR-05,107,Digital Cam,18,87
+BR-05,107,Digital Cam,19,87
+BR-05,107,Digital Cam,20,86
+BR-05,107,Digital Cam,21,79
+BR-05,107,Digital Cam,22,81
+BR-05,107,Digital Cam,23,90
+BR-05,107,Digital Cam,24,111
+BR-05,108,Smart Alarm,1,48
+BR-05,108,Smart Alarm,2,46
+BR-05,108,Smart Alarm,3,50
+BR-05,108,Smart Alarm,4,49
+BR-05,108,Smart Alarm,5,53
+BR-05,108,Smart Alarm,6,55
+BR-05,108,Smart Alarm,7,55
+BR-05,108,Smart Alarm,8,65
+BR-05,108,Smart Alarm,9,59
+BR-05,108,Smart Alarm,10,58
+BR-05,108,Smart Alarm,11,61
+BR-05,108,Smart Alarm,12,89
+BR-05,108,Smart Alarm,13,50
+BR-05,108,Smart Alarm,14,59
+BR-05,108,Smart Alarm,15,58
+BR-05,108,Smart Alarm,16,57
+BR-05,108,Smart Alarm,17,57
+BR-05,108,Smart Alarm,18,58
+BR-05,108,Smart Alarm,19,65
+BR-05,108,Smart Alarm,20,68
+BR-05,108,Smart Alarm,21,64
+BR-05,108,Smart Alarm,22,67
+BR-05,108,Smart Alarm,23,61
+BR-05,108,Smart Alarm,24,97
+BR-06,101,Television,1,126
+BR-06,101,Television,2,138
+BR-06,101,Television,3,128
+BR-06,101,Television,4,149
+BR-06,101,Television,5,149
+BR-06,101,Television,6,135
+BR-06,101,Television,7,142
+BR-06,101,Television,8,133
+BR-06,101,Television,9,137
+BR-06,101,Television,10,150
+BR-06,101,Television,11,183
+BR-06,101,Television,12,205
+BR-06,101,Television,13,152
+BR-06,101,Television,14,131
+BR-06,101,Television,15,161
+BR-06,101,Television,16,151
+BR-06,101,Television,17,141
+BR-06,101,Television,18,160
+BR-06,101,Television,19,178
+BR-06,101,Television,20,158
+BR-06,101,Television,21,148
+BR-06,101,Television,22,169
+BR-06,101,Television,23,179
+BR-06,101,Television,24,228
+BR-06,102,Loud Speaker,1,103
+BR-06,102,Loud Speaker,2,94
+BR-06,102,Loud Speaker,3,103
+BR-06,102,Loud Speaker,4,96
+BR-06,102,Loud Speaker,5,114
+BR-06,102,Loud Speaker,6,98
+BR-06,102,Loud Speaker,7,120
+BR-06,102,Loud Speaker,8,96
+BR-06,102,Loud Speaker,9,108
+BR-06,102,Loud Speaker,10,106
+BR-06,102,Loud Speaker,11,135
+BR-06,102,Loud Speaker,12,155
+BR-06,102,Loud Speaker,13,98
+BR-06,102,Loud Speaker,14,103
+BR-06,102,Loud Speaker,15,113
+BR-06,102,Loud Speaker,16,125
+BR-06,102,Loud Speaker,17,123
+BR-06,102,Loud Speaker,18,121
+BR-06,102,Loud Speaker,19,114
+BR-06,102,Loud Speaker,20,128
+BR-06,102,Loud Speaker,21,119
+BR-06,102,Loud Speaker,22,124
+BR-06,102,Loud Speaker,23,140
+BR-06,102,Loud Speaker,24,159
+BR-06,103,Mobile,1,231
+BR-06,103,Mobile,2,237
+BR-06,103,Mobile,3,247
+BR-06,103,Mobile,4,249
+BR-06,103,Mobile,5,228
+BR-06,103,Mobile,6,263
+BR-06,103,Mobile,7,226
+BR-06,103,Mobile,8,226
+BR-06,103,Mobile,9,249
+BR-06,103,Mobile,10,276
+BR-06,103,Mobile,11,322
+BR-06,103,Mobile,12,342
+BR-06,103,Mobile,13,255
+BR-06,103,Mobile,14,218
+BR-06,103,Mobile,15,233
+BR-06,103,Mobile,16,240
+BR-06,103,Mobile,17,234
+BR-06,103,Mobile,18,276
+BR-06,103,Mobile,19,286
+BR-06,103,Mobile,20,280
+BR-06,103,Mobile,21,225
+BR-06,103,Mobile,22,288
+BR-06,103,Mobile,23,327
+BR-06,103,Mobile,24,367
+BR-06,104,Tab,1,96
+BR-06,104,Tab,2,102
+BR-06,104,Tab,3,94
+BR-06,104,Tab,4,103
+BR-06,104,Tab,5,113
+BR-06,104,Tab,6,119
+BR-06,104,Tab,7,114
+BR-06,104,Tab,8,115
+BR-06,104,Tab,9,102
+BR-06,104,Tab,10,116
+BR-06,104,Tab,11,130
+BR-06,104,Tab,12,168
+BR-06,104,Tab,13,108
+BR-06,104,Tab,14,118
+BR-06,104,Tab,15,104
+BR-06,104,Tab,16,129
+BR-06,104,Tab,17,100
+BR-06,104,Tab,18,115
+BR-06,104,Tab,19,128
+BR-06,104,Tab,20,108
+BR-06,104,Tab,21,119
+BR-06,104,Tab,22,119
+BR-06,104,Tab,23,129
+BR-06,104,Tab,24,140
+BR-06,105,Notebook,1,179
+BR-06,105,Notebook,2,184
+BR-06,105,Notebook,3,169
+BR-06,105,Notebook,4,189
+BR-06,105,Notebook,5,194
+BR-06,105,Notebook,6,168
+BR-06,105,Notebook,7,159
+BR-06,105,Notebook,8,220
+BR-06,105,Notebook,9,184
+BR-06,105,Notebook,10,190
+BR-06,105,Notebook,11,236
+BR-06,105,Notebook,12,278
+BR-06,105,Notebook,13,175
+BR-06,105,Notebook,14,170
+BR-06,105,Notebook,15,177
+BR-06,105,Notebook,16,210
+BR-06,105,Notebook,17,226
+BR-06,105,Notebook,18,172
+BR-06,105,Notebook,19,212
+BR-06,105,Notebook,20,213
+BR-06,105,Notebook,21,207
+BR-06,105,Notebook,22,203
+BR-06,105,Notebook,23,232
+BR-06,105,Notebook,24,304
+BR-06,106,Screen,1,114
+BR-06,106,Screen,2,131
+BR-06,106,Screen,3,118
+BR-06,106,Screen,4,132
+BR-06,106,Screen,5,127
+BR-06,106,Screen,6,113
+BR-06,106,Screen,7,153
+BR-06,106,Screen,8,135
+BR-06,106,Screen,9,148
+BR-06,106,Screen,10,137
+BR-06,106,Screen,11,173
+BR-06,106,Screen,12,181
+BR-06,106,Screen,13,130
+BR-06,106,Screen,14,129
+BR-06,106,Screen,15,129
+BR-06,106,Screen,16,131
+BR-06,106,Screen,17,139
+BR-06,106,Screen,18,131
+BR-06,106,Screen,19,148
+BR-06,106,Screen,20,135
+BR-06,106,Screen,21,140
+BR-06,106,Screen,22,136
+BR-06,106,Screen,23,170
+BR-06,106,Screen,24,203
+BR-06,107,Digital Cam,1,70
+BR-06,107,Digital Cam,2,76
+BR-06,107,Digital Cam,3,89
+BR-06,107,Digital Cam,4,90
+BR-06,107,Digital Cam,5,74
+BR-06,107,Digital Cam,6,77
+BR-06,107,Digital Cam,7,95
+BR-06,107,Digital Cam,8,90
+BR-06,107,Digital Cam,9,86
+BR-06,107,Digital Cam,10,89
+BR-06,107,Digital Cam,11,97
+BR-06,107,Digital Cam,12,126
+BR-06,107,Digital Cam,13,79
+BR-06,107,Digital Cam,14,84
+BR-06,107,Digital Cam,15,87
+BR-06,107,Digital Cam,16,76
+BR-06,107,Digital Cam,17,91
+BR-06,107,Digital Cam,18,93
+BR-06,107,Digital Cam,19,86
+BR-06,107,Digital Cam,20,108
+BR-06,107,Digital Cam,21,81
+BR-06,107,Digital Cam,22,86
+BR-06,107,Digital Cam,23,123
+BR-06,107,Digital Cam,24,114
+BR-06,108,Smart Alarm,1,61
+BR-06,108,Smart Alarm,2,65
+BR-06,108,Smart Alarm,3,58
+BR-06,108,Smart Alarm,4,69
+BR-06,108,Smart Alarm,5,67
+BR-06,108,Smart Alarm,6,59
+BR-06,108,Smart Alarm,7,66
+BR-06,108,Smart Alarm,8,69
+BR-06,108,Smart Alarm,9,65
+BR-06,108,Smart Alarm,10,79
+BR-06,108,Smart Alarm,11,85
+BR-06,108,Smart Alarm,12,83
+BR-06,108,Smart Alarm,13,63
+BR-06,108,Smart Alarm,14,71
+BR-06,108,Smart Alarm,15,62
+BR-06,108,Smart Alarm,16,75
+BR-06,108,Smart Alarm,17,79
+BR-06,108,Smart Alarm,18,71
+BR-06,108,Smart Alarm,19,79
+BR-06,108,Smart Alarm,20,76
+BR-06,108,Smart Alarm,21,80
+BR-06,108,Smart Alarm,22,78
+BR-06,108,Smart Alarm,23,87
+BR-06,108,Smart Alarm,24,88
+BR-07,101,Television,1,71
+BR-07,101,Television,2,63
+BR-07,101,Television,3,76
+BR-07,101,Television,4,74
+BR-07,101,Television,5,71
+BR-07,101,Television,6,76
+BR-07,101,Television,7,88
+BR-07,101,Television,8,86
+BR-07,101,Television,9,72
+BR-07,101,Television,10,86
+BR-07,101,Television,11,87
+BR-07,101,Television,12,109
+BR-07,101,Television,13,81
+BR-07,101,Television,14,73
+BR-07,101,Television,15,86
+BR-07,101,Television,16,88
+BR-07,101,Television,17,82
+BR-07,101,Television,18,93
+BR-07,101,Television,19,83
+BR-07,101,Television,20,88
+BR-07,101,Television,21,71
+BR-07,101,Television,22,86
+BR-07,101,Television,23,99
+BR-07,101,Television,24,117
+BR-07,102,Loud Speaker,1,46
+BR-07,102,Loud Speaker,2,53
+BR-07,102,Loud Speaker,3,52
+BR-07,102,Loud Speaker,4,59
+BR-07,102,Loud Speaker,5,59
+BR-07,102,Loud Speaker,6,64
+BR-07,102,Loud Speaker,7,64
+BR-07,102,Loud Speaker,8,61
+BR-07,102,Loud Speaker,9,57
+BR-07,102,Loud Speaker,10,57
+BR-07,102,Loud Speaker,11,64
+BR-07,102,Loud Speaker,12,79
+BR-07,102,Loud Speaker,13,58
+BR-07,102,Loud Speaker,14,55
+BR-07,102,Loud Speaker,15,57
+BR-07,102,Loud Speaker,16,61
+BR-07,102,Loud Speaker,17,60
+BR-07,102,Loud Speaker,18,72
+BR-07,102,Loud Speaker,19,64
+BR-07,102,Loud Speaker,20,65
+BR-07,102,Loud Speaker,21,61
+BR-07,102,Loud Speaker,22,72
+BR-07,102,Loud Speaker,23,77
+BR-07,102,Loud Speaker,24,86
+BR-07,103,Mobile,1,104
+BR-07,103,Mobile,2,117
+BR-07,103,Mobile,3,128
+BR-07,103,Mobile,4,113
+BR-07,103,Mobile,5,133
+BR-07,103,Mobile,6,125
+BR-07,103,Mobile,7,129
+BR-07,103,Mobile,8,149
+BR-07,103,Mobile,9,145
+BR-07,103,Mobile,10,131
+BR-07,103,Mobile,11,163
+BR-07,103,Mobile,12,199
+BR-07,103,Mobile,13,116
+BR-07,103,Mobile,14,122
+BR-07,103,Mobile,15,141
+BR-07,103,Mobile,16,119
+BR-07,103,Mobile,17,143
+BR-07,103,Mobile,18,137
+BR-07,103,Mobile,19,149
+BR-07,103,Mobile,20,130
+BR-07,103,Mobile,21,120
+BR-07,103,Mobile,22,167
+BR-07,103,Mobile,23,172
+BR-07,103,Mobile,24,219
+BR-07,104,Tab,1,54
+BR-07,104,Tab,2,54
+BR-07,104,Tab,3,54
+BR-07,104,Tab,4,56
+BR-07,104,Tab,5,54
+BR-07,104,Tab,6,63
+BR-07,104,Tab,7,62
+BR-07,104,Tab,8,56
+BR-07,104,Tab,9,61
+BR-07,104,Tab,10,59
+BR-07,104,Tab,11,62
+BR-07,104,Tab,12,85
+BR-07,104,Tab,13,57
+BR-07,104,Tab,14,50
+BR-07,104,Tab,15,63
+BR-07,104,Tab,16,65
+BR-07,104,Tab,17,70
+BR-07,104,Tab,18,65
+BR-07,104,Tab,19,76
+BR-07,104,Tab,20,66
+BR-07,104,Tab,21,62
+BR-07,104,Tab,22,73
+BR-07,104,Tab,23,70
+BR-07,104,Tab,24,90
+BR-07,105,Notebook,1,85
+BR-07,105,Notebook,2,89
+BR-07,105,Notebook,3,89
+BR-07,105,Notebook,4,97
+BR-07,105,Notebook,5,90
+BR-07,105,Notebook,6,97
+BR-07,105,Notebook,7,90
+BR-07,105,Notebook,8,105
+BR-07,105,Notebook,9,88
+BR-07,105,Notebook,10,102
+BR-07,105,Notebook,11,126
+BR-07,105,Notebook,12,145
+BR-07,105,Notebook,13,93
+BR-07,105,Notebook,14,83
+BR-07,105,Notebook,15,97
+BR-07,105,Notebook,16,90
+BR-07,105,Notebook,17,109
+BR-07,105,Notebook,18,109
+BR-07,105,Notebook,19,105
+BR-07,105,Notebook,20,97
+BR-07,105,Notebook,21,92
+BR-07,105,Notebook,22,100
+BR-07,105,Notebook,23,123
+BR-07,105,Notebook,24,156
+BR-07,106,Screen,1,64
+BR-07,106,Screen,2,63
+BR-07,106,Screen,3,64
+BR-07,106,Screen,4,66
+BR-07,106,Screen,5,79
+BR-07,106,Screen,6,67
+BR-07,106,Screen,7,78
+BR-07,106,Screen,8,82
+BR-07,106,Screen,9,75
+BR-07,106,Screen,10,73
+BR-07,106,Screen,11,81
+BR-07,106,Screen,12,101
+BR-07,106,Screen,13,66
+BR-07,106,Screen,14,77
+BR-07,106,Screen,15,70
+BR-07,106,Screen,16,78
+BR-07,106,Screen,17,77
+BR-07,106,Screen,18,68
+BR-07,106,Screen,19,72
+BR-07,106,Screen,20,80
+BR-07,106,Screen,21,72
+BR-07,106,Screen,22,74
+BR-07,106,Screen,23,90
+BR-07,106,Screen,24,91
+BR-07,107,Digital Cam,1,41
+BR-07,107,Digital Cam,2,39
+BR-07,107,Digital Cam,3,45
+BR-07,107,Digital Cam,4,43
+BR-07,107,Digital Cam,5,45
+BR-07,107,Digital Cam,6,44
+BR-07,107,Digital Cam,7,54
+BR-07,107,Digital Cam,8,51
+BR-07,107,Digital Cam,9,44
+BR-07,107,Digital Cam,10,43
+BR-07,107,Digital Cam,11,52
+BR-07,107,Digital Cam,12,63
+BR-07,107,Digital Cam,13,46
+BR-07,107,Digital Cam,14,42
+BR-07,107,Digital Cam,15,49
+BR-07,107,Digital Cam,16,47
+BR-07,107,Digital Cam,17,47
+BR-07,107,Digital Cam,18,48
+BR-07,107,Digital Cam,19,47
+BR-07,107,Digital Cam,20,43
+BR-07,107,Digital Cam,21,46
+BR-07,107,Digital Cam,22,56
+BR-07,107,Digital Cam,23,57
+BR-07,107,Digital Cam,24,74
+BR-07,108,Smart Alarm,1,34
+BR-07,108,Smart Alarm,2,29
+BR-07,108,Smart Alarm,3,37
+BR-07,108,Smart Alarm,4,37
+BR-07,108,Smart Alarm,5,31
+BR-07,108,Smart Alarm,6,39
+BR-07,108,Smart Alarm,7,37
+BR-07,108,Smart Alarm,8,42
+BR-07,108,Smart Alarm,9,40
+BR-07,108,Smart Alarm,10,34
+BR-07,108,Smart Alarm,11,45
+BR-07,108,Smart Alarm,12,48
+BR-07,108,Smart Alarm,13,34
+BR-07,108,Smart Alarm,14,34
+BR-07,108,Smart Alarm,15,34
+BR-07,108,Smart Alarm,16,41
+BR-07,108,Smart Alarm,17,35
+BR-07,108,Smart Alarm,18,37
+BR-07,108,Smart Alarm,19,38
+BR-07,108,Smart Alarm,20,38
+BR-07,108,Smart Alarm,21,40
+BR-07,108,Smart Alarm,22,38
+BR-07,108,Smart Alarm,23,45
+BR-07,108,Smart Alarm,24,59
+BR-08,101,Television,1,54
+BR-08,101,Television,2,53
+BR-08,101,Television,3,57
+BR-08,101,Television,4,61
+BR-08,101,Television,5,62
+BR-08,101,Television,6,63
+BR-08,101,Television,7,71
+BR-08,101,Television,8,71
+BR-08,101,Television,9,64
+BR-08,101,Television,10,58
+BR-08,101,Television,11,74
+BR-08,101,Television,12,93
+BR-08,101,Television,13,57
+BR-08,101,Television,14,62
+BR-08,101,Television,15,61
+BR-08,101,Television,16,69
+BR-08,101,Television,17,70
+BR-08,101,Television,18,69
+BR-08,101,Television,19,70
+BR-08,101,Television,20,76
+BR-08,101,Television,21,65
+BR-08,101,Television,22,78
+BR-08,101,Television,23,95
+BR-08,101,Television,24,105
+BR-08,102,Loud Speaker,1,42
+BR-08,102,Loud Speaker,2,46
+BR-08,102,Loud Speaker,3,45
+BR-08,102,Loud Speaker,4,52
+BR-08,102,Loud Speaker,5,49
+BR-08,102,Loud Speaker,6,53
+BR-08,102,Loud Speaker,7,53
+BR-08,102,Loud Speaker,8,52
+BR-08,102,Loud Speaker,9,58
+BR-08,102,Loud Speaker,10,57
+BR-08,102,Loud Speaker,11,63
+BR-08,102,Loud Speaker,12,70
+BR-08,102,Loud Speaker,13,51
+BR-08,102,Loud Speaker,14,51
+BR-08,102,Loud Speaker,15,46
+BR-08,102,Loud Speaker,16,62
+BR-08,102,Loud Speaker,17,58
+BR-08,102,Loud Speaker,18,56
+BR-08,102,Loud Speaker,19,66
+BR-08,102,Loud Speaker,20,56
+BR-08,102,Loud Speaker,21,47
+BR-08,102,Loud Speaker,22,58
+BR-08,102,Loud Speaker,23,63
+BR-08,102,Loud Speaker,24,72
+BR-08,103,Mobile,1,111
+BR-08,103,Mobile,2,88
+BR-08,103,Mobile,3,105
+BR-08,103,Mobile,4,100
+BR-08,103,Mobile,5,116
+BR-08,103,Mobile,6,107
+BR-08,103,Mobile,7,96
+BR-08,103,Mobile,8,120
+BR-08,103,Mobile,9,101
+BR-08,103,Mobile,10,107
+BR-08,103,Mobile,11,134
+BR-08,103,Mobile,12,164
+BR-08,103,Mobile,13,115
+BR-08,103,Mobile,14,116
+BR-08,103,Mobile,15,107
+BR-08,103,Mobile,16,120
+BR-08,103,Mobile,17,121
+BR-08,103,Mobile,18,115
+BR-08,103,Mobile,19,119
+BR-08,103,Mobile,20,143
+BR-08,103,Mobile,21,118
+BR-08,103,Mobile,22,141
+BR-08,103,Mobile,23,151
+BR-08,103,Mobile,24,183
+BR-08,104,Tab,1,51
+BR-08,104,Tab,2,48
+BR-08,104,Tab,3,43
+BR-08,104,Tab,4,54
+BR-08,104,Tab,5,46
+BR-08,104,Tab,6,49
+BR-08,104,Tab,7,54
+BR-08,104,Tab,8,54
+BR-08,104,Tab,9,54
+BR-08,104,Tab,10,55
+BR-08,104,Tab,11,52
+BR-08,104,Tab,12,65
+BR-08,104,Tab,13,44
+BR-08,104,Tab,14,49
+BR-08,104,Tab,15,50
+BR-08,104,Tab,16,51
+BR-08,104,Tab,17,46
+BR-08,104,Tab,18,49
+BR-08,104,Tab,19,52
+BR-08,104,Tab,20,56
+BR-08,104,Tab,21,47
+BR-08,104,Tab,22,52
+BR-08,104,Tab,23,68
+BR-08,104,Tab,24,76
+BR-08,105,Notebook,1,73
+BR-08,105,Notebook,2,75
+BR-08,105,Notebook,3,80
+BR-08,105,Notebook,4,70
+BR-08,105,Notebook,5,84
+BR-08,105,Notebook,6,78
+BR-08,105,Notebook,7,98
+BR-08,105,Notebook,8,91
+BR-08,105,Notebook,9,81
+BR-08,105,Notebook,10,79
+BR-08,105,Notebook,11,99
+BR-08,105,Notebook,12,107
+BR-08,105,Notebook,13,79
+BR-08,105,Notebook,14,80
+BR-08,105,Notebook,15,92
+BR-08,105,Notebook,16,96
+BR-08,105,Notebook,17,93
+BR-08,105,Notebook,18,86
+BR-08,105,Notebook,19,104
+BR-08,105,Notebook,20,95
+BR-08,105,Notebook,21,103
+BR-08,105,Notebook,22,98
+BR-08,105,Notebook,23,98
+BR-08,105,Notebook,24,131
+BR-08,106,Screen,1,54
+BR-08,106,Screen,2,54
+BR-08,106,Screen,3,56
+BR-08,106,Screen,4,53
+BR-08,106,Screen,5,66
+BR-08,106,Screen,6,62
+BR-08,106,Screen,7,73
+BR-08,106,Screen,8,58
+BR-08,106,Screen,9,68
+BR-08,106,Screen,10,64
+BR-08,106,Screen,11,81
+BR-08,106,Screen,12,85
+BR-08,106,Screen,13,61
+BR-08,106,Screen,14,65
+BR-08,106,Screen,15,60
+BR-08,106,Screen,16,70
+BR-08,106,Screen,17,59
+BR-08,106,Screen,18,57
+BR-08,106,Screen,19,70
+BR-08,106,Screen,20,69
+BR-08,106,Screen,21,74
+BR-08,106,Screen,22,67
+BR-08,106,Screen,23,77
+BR-08,106,Screen,24,77
+BR-08,107,Digital Cam,1,32
+BR-08,107,Digital Cam,2,34
+BR-08,107,Digital Cam,3,37
+BR-08,107,Digital Cam,4,38
+BR-08,107,Digital Cam,5,42
+BR-08,107,Digital Cam,6,44
+BR-08,107,Digital Cam,7,38
+BR-08,107,Digital Cam,8,39
+BR-08,107,Digital Cam,9,41
+BR-08,107,Digital Cam,10,44
+BR-08,107,Digital Cam,11,53
+BR-08,107,Digital Cam,12,50
+BR-08,107,Digital Cam,13,37
+BR-08,107,Digital Cam,14,37
+BR-08,107,Digital Cam,15,44
+BR-08,107,Digital Cam,16,40
+BR-08,107,Digital Cam,17,36
+BR-08,107,Digital Cam,18,36
+BR-08,107,Digital Cam,19,51
+BR-08,107,Digital Cam,20,42
+BR-08,107,Digital Cam,21,41
+BR-08,107,Digital Cam,22,42
+BR-08,107,Digital Cam,23,47
+BR-08,107,Digital Cam,24,50
+BR-08,108,Smart Alarm,1,28
+BR-08,108,Smart Alarm,2,26
+BR-08,108,Smart Alarm,3,29
+BR-08,108,Smart Alarm,4,30
+BR-08,108,Smart Alarm,5,30
+BR-08,108,Smart Alarm,6,31
+BR-08,108,Smart Alarm,7,32
+BR-08,108,Smart Alarm,8,29
+BR-08,108,Smart Alarm,9,28
+BR-08,108,Smart Alarm,10,27
+BR-08,108,Smart Alarm,11,38
+BR-08,108,Smart Alarm,12,41
+BR-08,108,Smart Alarm,13,25
+BR-08,108,Smart Alarm,14,28
+BR-08,108,Smart Alarm,15,34
+BR-08,108,Smart Alarm,16,35
+BR-08,108,Smart Alarm,17,31
+BR-08,108,Smart Alarm,18,35
+BR-08,108,Smart Alarm,19,34
+BR-08,108,Smart Alarm,20,34
+BR-08,108,Smart Alarm,21,38
+BR-08,108,Smart Alarm,22,34
+BR-08,108,Smart Alarm,23,37
+BR-08,108,Smart Alarm,24,44
+BR-09,101,Television,1,104
+BR-09,101,Television,2,102
+BR-09,101,Television,3,99
+BR-09,101,Television,4,116
+BR-09,101,Television,5,127
+BR-09,101,Television,6,115
+BR-09,101,Television,7,123
+BR-09,101,Television,8,115
+BR-09,101,Television,9,110
+BR-09,101,Television,10,111
+BR-09,101,Television,11,129
+BR-09,101,Television,12,137
+BR-09,101,Television,13,94
+BR-09,101,Television,14,101
+BR-09,101,Television,15,118
+BR-09,101,Television,16,120
+BR-09,101,Television,17,118
+BR-09,101,Television,18,116
+BR-09,101,Television,19,108
+BR-09,101,Television,20,110
+BR-09,101,Television,21,141
+BR-09,101,Television,22,110
+BR-09,101,Television,23,154
+BR-09,101,Television,24,165
+BR-09,102,Loud Speaker,1,75
+BR-09,102,Loud Speaker,2,84
+BR-09,102,Loud Speaker,3,75
+BR-09,102,Loud Speaker,4,85
+BR-09,102,Loud Speaker,5,92
+BR-09,102,Loud Speaker,6,86
+BR-09,102,Loud Speaker,7,99
+BR-09,102,Loud Speaker,8,80
+BR-09,102,Loud Speaker,9,85
+BR-09,102,Loud Speaker,10,91
+BR-09,102,Loud Speaker,11,106
+BR-09,102,Loud Speaker,12,109
+BR-09,102,Loud Speaker,13,95
+BR-09,102,Loud Speaker,14,69
+BR-09,102,Loud Speaker,15,88
+BR-09,102,Loud Speaker,16,89
+BR-09,102,Loud Speaker,17,93
+BR-09,102,Loud Speaker,18,87
+BR-09,102,Loud Speaker,19,95
+BR-09,102,Loud Speaker,20,98
+BR-09,102,Loud Speaker,21,86
+BR-09,102,Loud Speaker,22,103
+BR-09,102,Loud Speaker,23,108
+BR-09,102,Loud Speaker,24,118
+BR-09,103,Mobile,1,173
+BR-09,103,Mobile,2,151
+BR-09,103,Mobile,3,173
+BR-09,103,Mobile,4,175
+BR-09,103,Mobile,5,183
+BR-09,103,Mobile,6,185
+BR-09,103,Mobile,7,195
+BR-09,103,Mobile,8,187
+BR-09,103,Mobile,9,187
+BR-09,103,Mobile,10,173
+BR-09,103,Mobile,11,202
+BR-09,103,Mobile,12,249
+BR-09,103,Mobile,13,179
+BR-09,103,Mobile,14,173
+BR-09,103,Mobile,15,161
+BR-09,103,Mobile,16,209
+BR-09,103,Mobile,17,181
+BR-09,103,Mobile,18,195
+BR-09,103,Mobile,19,195
+BR-09,103,Mobile,20,223
+BR-09,103,Mobile,21,184
+BR-09,103,Mobile,22,239
+BR-09,103,Mobile,23,217
+BR-09,103,Mobile,24,275
+BR-09,104,Tab,1,65
+BR-09,104,Tab,2,81
+BR-09,104,Tab,3,84
+BR-09,104,Tab,4,96
+BR-09,104,Tab,5,82
+BR-09,104,Tab,6,81
+BR-09,104,Tab,7,93
+BR-09,104,Tab,8,82
+BR-09,104,Tab,9,80
+BR-09,104,Tab,10,93
+BR-09,104,Tab,11,114
+BR-09,104,Tab,12,105
+BR-09,104,Tab,13,70
+BR-09,104,Tab,14,84
+BR-09,104,Tab,15,93
+BR-09,104,Tab,16,84
+BR-09,104,Tab,17,97
+BR-09,104,Tab,18,93
+BR-09,104,Tab,19,89
+BR-09,104,Tab,20,83
+BR-09,104,Tab,21,85
+BR-09,104,Tab,22,106
+BR-09,104,Tab,23,119
+BR-09,104,Tab,24,130
+BR-09,105,Notebook,1,124
+BR-09,105,Notebook,2,130
+BR-09,105,Notebook,3,115
+BR-09,105,Notebook,4,149
+BR-09,105,Notebook,5,133
+BR-09,105,Notebook,6,145
+BR-09,105,Notebook,7,142
+BR-09,105,Notebook,8,154
+BR-09,105,Notebook,9,142
+BR-09,105,Notebook,10,148
+BR-09,105,Notebook,11,160
+BR-09,105,Notebook,12,188
+BR-09,105,Notebook,13,144
+BR-09,105,Notebook,14,115
+BR-09,105,Notebook,15,140
+BR-09,105,Notebook,16,153
+BR-09,105,Notebook,17,151
+BR-09,105,Notebook,18,152
+BR-09,105,Notebook,19,170
+BR-09,105,Notebook,20,151
+BR-09,105,Notebook,21,151
+BR-09,105,Notebook,22,160
+BR-09,105,Notebook,23,184
+BR-09,105,Notebook,24,188
+BR-09,106,Screen,1,103
+BR-09,106,Screen,2,93
+BR-09,106,Screen,3,92
+BR-09,106,Screen,4,103
+BR-09,106,Screen,5,100
+BR-09,106,Screen,6,106
+BR-09,106,Screen,7,98
+BR-09,106,Screen,8,96
+BR-09,106,Screen,9,113
+BR-09,106,Screen,10,105
+BR-09,106,Screen,11,139
+BR-09,106,Screen,12,147
+BR-09,106,Screen,13,102
+BR-09,106,Screen,14,104
+BR-09,106,Screen,15,120
+BR-09,106,Screen,16,102
+BR-09,106,Screen,17,127
+BR-09,106,Screen,18,124
+BR-09,106,Screen,19,116
+BR-09,106,Screen,20,118
+BR-09,106,Screen,21,115
+BR-09,106,Screen,22,111
+BR-09,106,Screen,23,150
+BR-09,106,Screen,24,134
+BR-09,107,Digital Cam,1,54
+BR-09,107,Digital Cam,2,64
+BR-09,107,Digital Cam,3,59
+BR-09,107,Digital Cam,4,63
+BR-09,107,Digital Cam,5,67
+BR-09,107,Digital Cam,6,60
+BR-09,107,Digital Cam,7,64
+BR-09,107,Digital Cam,8,71
+BR-09,107,Digital Cam,9,67
+BR-09,107,Digital Cam,10,73
+BR-09,107,Digital Cam,11,79
+BR-09,107,Digital Cam,12,94
+BR-09,107,Digital Cam,13,64
+BR-09,107,Digital Cam,14,55
+BR-09,107,Digital Cam,15,65
+BR-09,107,Digital Cam,16,69
+BR-09,107,Digital Cam,17,63
+BR-09,107,Digital Cam,18,62
+BR-09,107,Digital Cam,19,82
+BR-09,107,Digital Cam,20,79
+BR-09,107,Digital Cam,21,67
+BR-09,107,Digital Cam,22,72
+BR-09,107,Digital Cam,23,88
+BR-09,107,Digital Cam,24,107
+BR-09,108,Smart Alarm,1,47
+BR-09,108,Smart Alarm,2,49
+BR-09,108,Smart Alarm,3,47
+BR-09,108,Smart Alarm,4,58
+BR-09,108,Smart Alarm,5,49
+BR-09,108,Smart Alarm,6,48
+BR-09,108,Smart Alarm,7,56
+BR-09,108,Smart Alarm,8,52
+BR-09,108,Smart Alarm,9,45
+BR-09,108,Smart Alarm,10,55
+BR-09,108,Smart Alarm,11,58
+BR-09,108,Smart Alarm,12,60
+BR-09,108,Smart Alarm,13,50
+BR-09,108,Smart Alarm,14,49
+BR-09,108,Smart Alarm,15,50
+BR-09,108,Smart Alarm,16,55
+BR-09,108,Smart Alarm,17,60
+BR-09,108,Smart Alarm,18,53
+BR-09,108,Smart Alarm,19,52
+BR-09,108,Smart Alarm,20,57
+BR-09,108,Smart Alarm,21,54
+BR-09,108,Smart Alarm,22,55
+BR-09,108,Smart Alarm,23,57
+BR-09,108,Smart Alarm,24,70
