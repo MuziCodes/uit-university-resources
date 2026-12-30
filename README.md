@@ -5,7 +5,7 @@ A public, open-access archive of UIT University Software Engineering study mater
 > **Scope:** Semesters 1 through 6 course and instructor resources from Google Drive and Microsoft Teams are included, along with merged 6th Semester `SC&D` Labs 01–11 (`MuziCodes/sdc-labs`). Personal student submissions, non-baseline `SC&D` labs, and **FYP** are excluded.
 > **Original Google Drive Folder:** [Study Material on Google Drive](https://drive.google.com/drive/folders/1sXlR9PtsB-c4fALzomXNNjcmiEtYf0oZ)
 
-**Repository Summary:** 1148 files uploaded directly (1597.3 MB) + 22 files linked via `.link.txt` documents.
+**Repository Summary:** 1148 files uploaded directly (1597.3 MB) + 3 files linked via `.link.txt` documents.
 
 ## Semesters & Courses
 
@@ -52,13 +52,13 @@ A public, open-access archive of UIT University Software Engineering study mater
 - [SRE](./4th%20Semester%20%2825%20Fall%29/SRE) (10 files)
 
 ### [5th Semester (26 Spring)](./5th%20Semester%20%2826%20Spring%29)
-*174 files in repo (259.0 MB), 19 linked externally*
+*174 files in repo (259.0 MB)*
 
-- [Computer Networks](./5th%20Semester%20%2826%20Spring%29/Computer%20Networks) (35 files)
-- [Operating Systems](./5th%20Semester%20%2826%20Spring%29/Operating%20Systems) (42 files)
-- [Probability & Statstics](./5th%20Semester%20%2826%20Spring%29/Probability%20%26%20Statstics) (17 files)
-- [SDA](./5th%20Semester%20%2826%20Spring%29/SDA) (39 files)
-- [SEE](./5th%20Semester%20%2826%20Spring%29/SEE) (60 files)
+- [Computer Networks](./5th%20Semester%20%2826%20Spring%29/Computer%20Networks) (33 files)
+- [Operating Systems](./5th%20Semester%20%2826%20Spring%29/Operating%20Systems) (39 files)
+- [Probability & Statstics](./5th%20Semester%20%2826%20Spring%29/Probability%20%26%20Statstics) (12 files)
+- [SDA](./5th%20Semester%20%2826%20Spring%29/SDA) (36 files)
+- [SEE](./5th%20Semester%20%2826%20Spring%29/SEE) (54 files)
 
 ### [6th Semester (26 Fall)](./6th%20Semester%20%2826%20Fall%29)
 *130 files in repo (49.7 MB)*
@@ -68,32 +68,13 @@ A public, open-access archive of UIT University Software Engineering study mater
 
 ## Large Files Linked Externally (`.link.txt`)
 
-GitHub enforces a strict 100 MB per-file limit for Git repositories. Large files exceeding 100 MB or view-only Teams/SharePoint recordings have a `.link.txt` document in their folder and are linked below:
+GitHub enforces a strict 100 MB per-file limit for Git repositories. Large files exceeding 100 MB have a `.link.txt` document in their folder and are linked below:
 
 | Semester | File | Size | Direct Link |
 | :--- | :--- | ---: | :--- |
 | 1st Semester (24 Spring) | `Human Communication The Basic Course 2015.pdf` | 103.7 MB | [Open in Drive](https://drive.google.com/file/d/1tL8xHvoXy7zXE_yfi-fqMw8LhnGAbVu3/view?usp=sharing) |
 | 2nd Semester (24 Fall) | `Head_First_Java_A_Brain-Friendly_Guide.pdf` | 156.0 MB | [Open in Drive](https://drive.google.com/file/d/1lmFLp6V41sE7wgCsp7U5xCSJS5h5HMir/view?usp=sharing) |
 | 4th Semester (25 Fall) | `Proteus 8.1 Pro Portable.exe` | 107.2 MB | [Open in Drive](https://drive.google.com/file/d/1QFb6K4J5VLk0KbCWD4z1_8HAb6ZPWs2v/view?usp=sharing) |
-| 5th Semester (26 Spring) | `Meeting in General-20260331_113013-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/ComputerNetworksBSVASpring2026-24SP-BS-SE-CNS-301-A-7553-Adn/Shared%20Documents/General/Recordings/Meeting%20in%20General-20260331_113013-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Meeting in General-20260401_122506-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/ComputerNetworksBSVASpring2026-24SP-BS-SE-CNS-301-A-7553-Adn/Shared%20Documents/General/Recordings/Meeting%20in%20General-20260401_122506-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Meeting in General-20260324_161509-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/Spring2026-24SP-BSSE-CSC-203-A-7589/Shared%20Documents/General/Recordings/Meeting%20in%20General-20260324_161509-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Meeting in General-20260331_121929UTC-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/Spring2026-24SP-BSSE-CSC-203-A-7589/Shared%20Documents/General/Recordings/Meeting%20in%20General-20260331_121929UTC-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Meeting in General-20260331_144912-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/Spring2026-24SP-BSSE-CSC-203-A-7589/Shared%20Documents/General/Recordings/Meeting%20in%20General-20260331_144912-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Thursday Rescheduled Online Class-20260402_142430-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/UITU-SP26-24SP-SE-Sect.A-ASC201-ProbabilityandStatistics-Reh/Shared%20Documents/General/Recordings/Thursday%20Rescheduled%20Online%20Class-20260402_142430-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Thursday's Online Classes-20260326_154429-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/UITU-SP26-24SP-SE-Sect.A-ASC201-ProbabilityandStatistics-Reh/Shared%20Documents/General/Recordings/Thursday%27s%20Online%20Classes-20260326_154429-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Thursday's Online Classes-20260326_164030-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/UITU-SP26-24SP-SE-Sect.A-ASC201-ProbabilityandStatistics-Reh/Shared%20Documents/General/Recordings/Thursday%27s%20Online%20Classes-20260326_164030-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Wednesday's Online Class-20260325_113212-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/UITU-SP26-24SP-SE-Sect.A-ASC201-ProbabilityandStatistics-Reh/Shared%20Documents/General/Recordings/Wednesday%27s%20Online%20Class-20260325_113212-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Wednesday's Online Class-20260401_113253-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/UITU-SP26-24SP-SE-Sect.A-ASC201-ProbabilityandStatistics-Reh/Shared%20Documents/General/Recordings/Wednesday%27s%20Online%20Class-20260401_113253-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Lab-20260331_102015-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/UITU-SP26-24B-SE-Sect.A-CSE-203-SoftwareDesignArchitecture-F/Shared%20Documents/General/Recordings/Lab-20260331_102015-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Lab-20260331_105009-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/UITU-SP26-24B-SE-Sect.A-CSE-203-SoftwareDesignArchitecture-F/Shared%20Documents/General/Recordings/Lab-20260331_105009-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Lecture-20260328_094820-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/UITU-SP26-24B-SE-Sect.A-CSE-203-SoftwareDesignArchitecture-F/Shared%20Documents/General/Recordings/Lecture-20260328_094820-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Thr Session SEE-20260326_113953-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/SP26SE312SoftwareEngineeringEconomics/Shared%20Documents/General/Recordings/Thr%20Session%20SEE-20260326_113953-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Thr Session SEE-20260326_142225-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/SP26SE312SoftwareEngineeringEconomics/Shared%20Documents/General/Recordings/Thr%20Session%20SEE-20260326_142225-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Thr Session SEE-20260326_144051-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/SP26SE312SoftwareEngineeringEconomics/Shared%20Documents/General/Recordings/Thr%20Session%20SEE-20260326_144051-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Thr Session SEE-20260402_113457-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/SP26SE312SoftwareEngineeringEconomics/Shared%20Documents/General/Recordings/Thr%20Session%20SEE-20260402_113457-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Wed Session SEE-20260325_132558-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/SP26SE312SoftwareEngineeringEconomics/Shared%20Documents/General/Recordings/Wed%20Session%20SEE-20260325_132558-Meeting%20Recording.mp4?web=1) |
-| 5th Semester (26 Spring) | `Wed Session SEE-20260401_133622-Meeting Recording.mp4` | >100 MB / Stream | [Open in SharePoint](https://pern.sharepoint.com/sites/SP26SE312SoftwareEngineeringEconomics/Shared%20Documents/General/Recordings/Wed%20Session%20SEE-20260401_133622-Meeting%20Recording.mp4?web=1) |
 
 ## Notes
 

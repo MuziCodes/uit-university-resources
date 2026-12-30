@@ -1,4 +1,0 @@
-Filename: Thr Session SEE-20260402_113457-Meeting Recording.mp4
-Original Context: General / Shared / Recordings (2026-04-02)
-Teams / SharePoint Source Link: https://pern.sharepoint.com/sites/SP26SE312SoftwareEngineeringEconomics/Shared%20Documents/General/Recordings/Thr%20Session%20SEE-20260402_113457-Meeting%20Recording.mp4?web=1
-Reason: Teams meeting recording video (>100 MB / view-only Stream link excluded from direct Git binary commit)
