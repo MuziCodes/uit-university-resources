@@ -1,0 +1,4 @@
+Filename: Thursday Rescheduled Online Class-20260402_142430-Meeting Recording.mp4
+Original Context: General / Shared / Recordings (2026-04-02)
+Teams / SharePoint Source Link: https://pern.sharepoint.com/sites/UITU-SP26-24SP-SE-Sect.A-ASC201-ProbabilityandStatistics-Reh/Shared%20Documents/General/Recordings/Thursday%20Rescheduled%20Online%20Class-20260402_142430-Meeting%20Recording.mp4?web=1
+Reason: Teams meeting recording video (>100 MB / view-only Stream link excluded from direct Git binary commit)

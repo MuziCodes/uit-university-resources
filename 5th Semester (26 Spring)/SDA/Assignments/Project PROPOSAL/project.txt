@@ -1,0 +1,14 @@
+
+Make presentation on your project, most likely slides include:
+Introduction of your topic
+
+problem statement
+
+solution (includes your design pattern + complete design pattern diagrams(in uml), & code)
+
+your working application
+
+future work
+
+conclusion
+
