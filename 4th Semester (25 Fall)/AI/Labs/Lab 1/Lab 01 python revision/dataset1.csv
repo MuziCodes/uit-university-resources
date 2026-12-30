@@ -1,0 +1,866 @@
+ID,Age,Gender,Height,Weight,BMI,Label
+1,25,Male,175,80,25.3,Normal Weight
+2,30,Female,160,,22.5,Normal Weight
+3,35,Male,180,,27.3,Overweight
+4,40,Female,150,,20,Underweight
+5,45,Male,190,,31.2,Obese
+6,50,Female,140,,16.7,Underweight
+7,55,,200,,34.2,Obese
+8,60,,130,,13.3,Underweight
+9,65,,210,,37.2,Obese
+10,70,,120,,10,Underweight
+11,18,,175,,23.4,Normal Weight
+12,23,,160,,20,Underweight
+13,28,,180,,25.3,Normal Weight
+14,33,,150,,22.5,Normal Weight
+15,38,,190,,27.3,Overweight
+16,43,,140,,20,Underweight
+17,48,,200,,31.2,Obese
+18,53,,130,,16.7,Underweight
+19,58,,210,,34.2,Obese
+20,63,,120,,13.3,Underweight
+21,68,,175,80,25.3,Normal Weight
+22,73,,160,60,22.5,Normal Weight
+23,78,,180,90,27.3,Overweight
+24,83,,150,50,20,Underweight
+25,88,,190,100,31.2,Obese
+26,93,,140,40,16.7,Underweight
+27,98,,200,110,34.2,Obese
+28,103,,130,30,13.3,Underweight
+29,108,,210,120,37.2,Obese
+30,19,,175,75,24.2,Normal Weight
+31,24,,160,55,21.2,Normal Weight
+32,29,,180,85,26.1,Overweight
+33,39,,190,95,27,Overweight
+34,44,,140,75,25,Overweight
+35,49,,200,105,28.9,Obese
+36,54,,130,85,27.5,Overweight
+37,59,,210,115,30.8,Obese
+38,64,,120,95,29.1,Overweight
+39,17,,175,65,22.7,Normal Weight
+40,22,,160,45,18.7,Underweight
+41,27,,180,75,24.2,Normal Weight
+42,32,,150,55,21.2,Normal Weight
+43,37,,190,85,26.1,Overweight
+44,42,,140,65,22.7,Normal Weight
+45,47,,200,95,27,Overweight
+46,52,,130,75,25,Overweight
+47,57,,210,105,28.9,Obese
+48,62,,120,85,27.5,Overweight
+49,67,,175,65,22.7,Normal Weight
+50,72,,160,45,18.7,Underweight
+51,77,,180,75,24.2,Normal Weight
+52,82,,150,55,21.2,Normal Weight
+53,87,,190,85,26.1,Overweight
+54,92,,140,65,22.7,Normal Weight
+55,97,,200,95,27,Overweight
+56,102,,130,75,25,Overweight
+57,107,,210,105,28.9,Obese
+58,112,,120,85,27.5,Overweight
+59,16,,175,55,21.2,Normal Weight
+60,21,,160,35,16.7,Underweight
+61,26,,180,65,22.7,Normal Weight
+62,31,,150,45,18.7,Underweight
+63,36,,190,75,24.2,Normal Weight
+64,41,,140,55,21.2,Normal Weight
+65,46,,200,85,26.1,Overweight
+66,51,,130,65,22.7,Normal Weight
+67,56,,210,95,27,Overweight
+68,61,,120,75,25,Overweight
+69,15,,175,45,18.7,Underweight
+70,20,,160,30,13.3,Underweight
+71,25,,180,55,21.2,Normal Weight
+72,30,,150,40,16.7,Underweight
+73,35,,190,65,22.7,Normal Weight
+74,40,,140,50,20,Underweight
+75,45,,200,75,24.2,Normal Weight
+76,50,,130,60,22.5,Normal Weight
+77,55,,210,85,26.1,Overweight
+78,60,,120,70,23.4,Normal Weight
+79,14,,175,35,16.7,Underweight
+80,19,,160,25,10,Underweight
+81,24,,180,45,18.7,Underweight
+82,29,Female,150,30,13.3,Underweight
+83,34,Male,190,55,21.2,Normal Weight
+84,13,Male,175,25,10,Underweight
+85,18,Female,160,20,8.3,Underweight
+86,23,Male,180,30,13.3,Underweight
+87,28,Female,150,25,10,Underweight
+88,33,Male,190,40,16.7,Underweight
+89,38,Female,140,35,16.7,Underweight
+90,43,Male,200,50,20,Underweight
+91,48,Female,130,40,16.7,Underweight
+92,53,Male,210,55,21.2,Normal Weight
+93,58,Female,120,35,16.7,Underweight
+94,12,Male,175,15,5.6,Underweight
+95,17,Female,160,15,5.6,Underweight
+96,22,Male,180,20,8.3,Underweight
+97,27,Female,150,20,8.3,Underweight
+98,32,Male,190,25,10,Underweight
+99,37,Female,140,25,10,Underweight
+100,42,Male,200,30,13.3,Underweight
+101,47,Female,130,30,13.3,Underweight
+102,52,Male,210,35,16.7,Underweight
+103,57,Female,120,25,10,Underweight
+104,11,Male,175,10,3.9,Underweight
+105,16,Female,160,10,3.9,Underweight
+106,21,Male,180,15,5.6,Underweight
+107,26,Female,150,15,5.6,Underweight
+108,31,Male,190,20,8.3,Underweight
+109,25,Male,175,80,25.3,Normal Weight
+110,30,Female,160,60,22.5,Normal Weight
+111,35,Male,180,90,27.3,Overweight
+112,40,Female,150,50,20,Underweight
+113,45,Male,190,100,31.2,Obese
+114,50,Female,140,40,16.7,Underweight
+115,55,,200,110,34.2,Obese
+116,60,,130,30,13.3,Underweight
+117,65,,210,120,37.2,Obese
+118,70,,120,20,10,Underweight
+119,18,,175,70,23.4,Normal Weight
+120,23,,160,50,20,Underweight
+121,28,,180,80,25.3,Normal Weight
+122,33,,150,60,22.5,Normal Weight
+123,38,,190,90,27.3,Overweight
+124,43,,140,50,20,Underweight
+125,48,,200,100,31.2,Obese
+126,53,,130,40,16.7,Underweight
+127,58,,210,110,34.2,Obese
+128,63,,120,30,13.3,Underweight
+129,68,,175,80,25.3,Normal Weight
+130,73,,160,60,22.5,Normal Weight
+131,78,,180,90,27.3,Overweight
+132,83,,150,50,20,Underweight
+133,88,,190,100,31.2,Obese
+134,93,,140,40,16.7,Underweight
+135,98,,200,110,34.2,Obese
+136,103,,130,30,13.3,Underweight
+137,108,,210,120,37.2,Obese
+138,19,,175,75,24.2,Normal Weight
+139,24,,160,55,21.2,Normal Weight
+140,29,,180,85,26.1,Overweight
+141,39,,190,95,27,Overweight
+142,44,,140,75,25,Overweight
+143,49,,200,105,28.9,Obese
+144,54,,130,85,27.5,Overweight
+145,59,,210,115,30.8,Obese
+146,64,,120,95,29.1,Overweight
+147,17,,175,65,22.7,Normal Weight
+148,22,,160,45,18.7,Underweight
+149,27,,180,75,24.2,Normal Weight
+150,32,,150,55,21.2,Normal Weight
+151,37,,190,85,26.1,Overweight
+152,42,,140,65,22.7,Normal Weight
+153,47,,200,95,27,Overweight
+154,52,,130,75,25,Overweight
+155,57,,210,105,28.9,Obese
+156,62,,120,85,27.5,Overweight
+157,67,,175,65,22.7,Normal Weight
+158,72,,160,45,18.7,Underweight
+159,77,,180,75,24.2,Normal Weight
+160,82,,150,55,21.2,Normal Weight
+161,87,,190,85,26.1,Overweight
+162,92,,140,65,22.7,Normal Weight
+163,97,,200,95,27,Overweight
+164,102,,130,75,25,Overweight
+165,107,,210,105,28.9,Obese
+166,112,,120,85,27.5,Overweight
+167,16,,175,55,21.2,Normal Weight
+168,21,,160,35,16.7,Underweight
+169,26,,180,65,22.7,Normal Weight
+170,31,,150,45,18.7,Underweight
+171,36,,190,75,24.2,Normal Weight
+172,41,,140,55,21.2,Normal Weight
+173,46,,200,85,26.1,Overweight
+174,51,,130,65,22.7,Normal Weight
+175,56,,210,95,27,Overweight
+176,61,,120,75,25,Overweight
+177,15,,175,45,18.7,Underweight
+178,20,,160,30,13.3,Underweight
+179,25,,180,55,21.2,Normal Weight
+180,30,,150,40,16.7,Underweight
+181,35,,190,65,22.7,Normal Weight
+182,40,,140,50,20,Underweight
+183,45,,200,75,24.2,Normal Weight
+184,50,,130,60,22.5,Normal Weight
+185,55,,210,85,26.1,Overweight
+186,60,,120,70,23.4,Normal Weight
+187,14,,175,35,16.7,Underweight
+188,19,,160,25,10,Underweight
+189,24,,180,45,18.7,Underweight
+190,29,Female,150,30,13.3,Underweight
+191,34,Male,190,55,21.2,Normal Weight
+192,13,Male,175,25,10,Underweight
+193,18,Female,160,20,8.3,Underweight
+194,23,Male,180,30,13.3,Underweight
+195,28,Female,150,25,10,Underweight
+196,33,Male,190,40,16.7,Underweight
+197,38,Female,140,35,16.7,Underweight
+198,43,Male,200,50,20,Underweight
+199,48,Female,130,40,16.7,Underweight
+200,53,Male,210,55,21.2,Normal Weight
+201,58,Female,120,35,16.7,Underweight
+202,12,Male,175,15,5.6,Underweight
+203,17,Female,160,15,5.6,Underweight
+204,22,Male,180,20,8.3,Underweight
+205,27,Female,150,20,8.3,Underweight
+206,32,Male,190,25,10,Underweight
+207,37,Female,140,25,10,Underweight
+208,42,Male,200,30,13.3,Underweight
+209,47,Female,130,30,13.3,Underweight
+210,52,Male,210,35,16.7,Underweight
+211,57,Female,120,25,10,Underweight
+212,11,Male,175,10,3.9,Underweight
+213,16,Female,160,10,3.9,Underweight
+214,21,Male,180,15,5.6,Underweight
+215,26,Female,150,15,5.6,Underweight
+216,31,Male,190,20,8.3,Underweight
+217,25,Male,175,80,25.3,Normal Weight
+218,30,Female,160,60,22.5,Normal Weight
+219,35,Male,180,90,27.3,Overweight
+220,40,Female,150,50,20,Underweight
+221,45,Male,190,100,31.2,Obese
+222,50,Female,140,40,16.7,Underweight
+223,55,,200,110,34.2,Obese
+224,60,,130,30,13.3,Underweight
+225,65,,210,120,37.2,Obese
+226,70,,120,20,10,Underweight
+227,18,,175,70,23.4,Normal Weight
+228,23,,160,50,20,Underweight
+229,28,,180,80,25.3,Normal Weight
+230,33,,150,60,22.5,Normal Weight
+231,38,,190,90,27.3,Overweight
+232,43,,140,50,20,Underweight
+233,48,,200,100,31.2,Obese
+234,53,,130,40,16.7,Underweight
+235,58,,210,110,34.2,Obese
+236,63,,120,30,13.3,Underweight
+237,68,,175,80,25.3,Normal Weight
+238,73,,160,60,22.5,Normal Weight
+239,78,,180,90,27.3,Overweight
+240,83,,150,50,20,Underweight
+241,88,,190,100,31.2,Obese
+242,93,,140,40,16.7,Underweight
+243,98,,200,110,34.2,Obese
+244,103,,130,30,13.3,Underweight
+245,108,,210,120,37.2,Obese
+246,19,,175,75,24.2,Normal Weight
+247,24,,160,55,21.2,Normal Weight
+248,29,,180,85,26.1,Overweight
+249,39,,190,95,27,Overweight
+250,44,,140,75,25,Overweight
+251,49,,200,105,28.9,Obese
+252,54,,130,85,27.5,Overweight
+253,59,,210,115,30.8,Obese
+254,64,,120,95,29.1,Overweight
+255,17,,175,65,22.7,Normal Weight
+256,22,,160,45,18.7,Underweight
+257,27,,180,75,24.2,Normal Weight
+258,32,,150,55,21.2,Normal Weight
+259,37,,190,85,26.1,Overweight
+260,42,,140,65,22.7,Normal Weight
+261,47,,200,95,27,Overweight
+262,52,,130,75,25,Overweight
+263,57,,210,105,28.9,Obese
+264,62,,120,85,27.5,Overweight
+265,67,,175,65,22.7,Normal Weight
+266,72,,160,45,18.7,Underweight
+267,77,,180,75,24.2,Normal Weight
+268,82,,150,55,21.2,Normal Weight
+269,87,,190,85,26.1,Overweight
+270,92,,140,65,22.7,Normal Weight
+271,97,,200,95,27,Overweight
+272,102,,130,75,25,Overweight
+273,107,,210,105,28.9,Obese
+274,112,,120,85,27.5,Overweight
+275,16,,175,55,21.2,Normal Weight
+276,21,,160,35,16.7,Underweight
+277,26,,180,65,22.7,Normal Weight
+278,31,,150,45,18.7,Underweight
+279,36,,190,75,24.2,Normal Weight
+280,41,,140,55,21.2,Normal Weight
+281,46,,200,85,26.1,Overweight
+282,51,,130,65,22.7,Normal Weight
+283,56,,210,95,27,Overweight
+284,61,,120,75,25,Overweight
+285,15,,175,45,18.7,Underweight
+286,20,,160,30,13.3,Underweight
+287,25,,180,55,21.2,Normal Weight
+288,30,,150,40,16.7,Underweight
+289,35,,190,65,22.7,Normal Weight
+290,40,,140,50,20,Underweight
+291,45,,200,75,24.2,Normal Weight
+292,50,,130,60,22.5,Normal Weight
+293,55,,210,85,26.1,Overweight
+294,60,,120,70,23.4,Normal Weight
+295,14,,175,35,16.7,Underweight
+296,19,,160,25,10,Underweight
+297,24,,180,45,18.7,Underweight
+298,29,Female,150,30,13.3,Underweight
+299,34,Male,190,55,21.2,Normal Weight
+300,13,Male,175,25,10,Underweight
+301,18,Female,160,20,8.3,Underweight
+302,23,Male,180,30,13.3,Underweight
+303,28,Female,150,25,10,Underweight
+304,33,Male,190,40,16.7,Underweight
+305,38,Female,140,35,16.7,Underweight
+306,43,Male,200,50,20,Underweight
+307,48,Female,130,40,16.7,Underweight
+308,53,Male,210,55,21.2,Normal Weight
+309,58,Female,120,35,16.7,Underweight
+310,12,Male,175,15,5.6,Underweight
+311,17,Female,160,15,5.6,Underweight
+312,22,Male,180,20,8.3,Underweight
+313,27,Female,150,20,8.3,Underweight
+314,32,Male,190,25,10,Underweight
+315,37,Female,140,25,10,Underweight
+316,42,Male,200,30,13.3,Underweight
+317,47,Female,130,30,13.3,Underweight
+318,52,Male,210,35,16.7,Underweight
+319,57,Female,120,25,10,Underweight
+320,11,Male,175,10,3.9,Underweight
+321,16,Female,160,10,3.9,Underweight
+322,21,Male,180,15,5.6,Underweight
+323,26,Female,150,15,5.6,Underweight
+324,31,Male,190,20,8.3,Underweight
+325,25,Male,175,80,25.3,Normal Weight
+326,30,Female,160,60,22.5,Normal Weight
+327,35,Male,180,90,27.3,Overweight
+328,40,Female,150,50,20,Underweight
+329,45,Male,190,100,31.2,Obese
+330,50,Female,140,40,16.7,Underweight
+331,55,,200,110,34.2,Obese
+332,60,,130,30,13.3,Underweight
+333,65,,210,120,37.2,Obese
+334,70,,120,20,10,Underweight
+335,18,,175,70,23.4,Normal Weight
+336,23,,160,50,20,Underweight
+337,28,,180,80,25.3,Normal Weight
+338,33,,150,60,22.5,Normal Weight
+339,38,,190,90,27.3,Overweight
+340,43,,140,50,20,Underweight
+341,48,,200,100,31.2,Obese
+342,53,,130,40,16.7,Underweight
+343,58,,210,110,34.2,Obese
+344,63,,120,30,13.3,Underweight
+345,68,,175,80,25.3,Normal Weight
+346,73,,160,60,22.5,Normal Weight
+347,78,,180,90,27.3,Overweight
+348,83,,150,50,20,Underweight
+349,88,,190,100,31.2,Obese
+350,93,,140,40,16.7,Underweight
+351,98,,200,110,34.2,Obese
+352,103,,130,30,13.3,Underweight
+353,108,,210,120,37.2,Obese
+354,19,,175,75,24.2,Normal Weight
+355,24,,160,55,21.2,Normal Weight
+356,29,,180,85,26.1,Overweight
+357,39,,190,95,27,Overweight
+358,44,,140,75,25,Overweight
+359,49,,200,105,28.9,Obese
+360,54,,130,85,27.5,Overweight
+361,59,,210,115,30.8,Obese
+362,64,,120,95,29.1,Overweight
+363,17,,175,65,22.7,Normal Weight
+364,22,,160,45,18.7,Underweight
+365,27,,180,75,24.2,Normal Weight
+366,32,,150,55,21.2,Normal Weight
+367,37,,190,85,26.1,Overweight
+368,42,,140,65,22.7,Normal Weight
+369,47,,200,95,27,Overweight
+370,52,,130,75,25,Overweight
+371,57,,210,105,28.9,Obese
+372,62,,120,85,27.5,Overweight
+373,67,,175,65,22.7,Normal Weight
+374,72,,160,45,18.7,Underweight
+375,77,,180,75,24.2,Normal Weight
+376,82,,150,55,21.2,Normal Weight
+377,87,,190,85,26.1,Overweight
+378,92,,140,65,22.7,Normal Weight
+379,97,,200,95,27,Overweight
+380,102,,130,75,25,Overweight
+381,107,,210,105,28.9,Obese
+382,112,,120,85,27.5,Overweight
+383,16,,175,55,21.2,Normal Weight
+384,21,,160,35,16.7,Underweight
+385,26,,180,65,22.7,Normal Weight
+386,31,,150,45,18.7,Underweight
+387,36,,190,75,24.2,Normal Weight
+388,41,,140,55,21.2,Normal Weight
+389,46,,200,85,26.1,Overweight
+390,51,,130,65,22.7,Normal Weight
+391,56,,210,95,27,Overweight
+392,61,,120,75,25,Overweight
+393,15,,175,45,18.7,Underweight
+394,20,,160,30,13.3,Underweight
+395,25,,180,55,21.2,Normal Weight
+396,30,,150,40,16.7,Underweight
+397,35,,190,65,22.7,Normal Weight
+398,40,,140,50,20,Underweight
+399,45,,200,75,24.2,Normal Weight
+400,50,,130,60,22.5,Normal Weight
+401,55,,210,85,26.1,Overweight
+402,60,,120,70,23.4,Normal Weight
+403,14,,175,35,16.7,Underweight
+404,19,,160,25,10,Underweight
+405,24,,180,45,18.7,Underweight
+406,29,Female,150,30,13.3,Underweight
+407,34,Male,190,55,21.2,Normal Weight
+408,13,Male,175,25,10,Underweight
+409,18,Female,160,20,8.3,Underweight
+410,23,Male,180,30,13.3,Underweight
+411,28,Female,150,25,10,Underweight
+412,33,Male,190,40,16.7,Underweight
+413,38,Female,140,35,16.7,Underweight
+414,43,Male,200,50,20,Underweight
+415,48,Female,130,40,16.7,Underweight
+416,53,Male,210,55,21.2,Normal Weight
+417,58,Female,120,35,16.7,Underweight
+418,12,Male,175,15,5.6,Underweight
+419,17,Female,160,15,5.6,Underweight
+420,22,Male,180,20,8.3,Underweight
+421,27,Female,150,20,8.3,Underweight
+422,32,Male,190,25,10,Underweight
+423,37,Female,140,25,10,Underweight
+424,42,Male,200,30,13.3,Underweight
+425,47,Female,130,30,13.3,Underweight
+426,52,Male,210,35,16.7,Underweight
+427,57,Female,120,25,10,Underweight
+428,11,Male,175,10,3.9,Underweight
+429,16,Female,160,10,3.9,Underweight
+430,21,Male,180,15,5.6,Underweight
+431,26,Female,150,15,5.6,Underweight
+432,31,Male,190,20,8.3,Underweight
+433,Age,Gender,Height,Weight,BMI,Label
+434,25,Male,175,80,25.3,Normal Weight
+435,30,Female,160,60,22.5,Normal Weight
+436,35,Male,180,90,27.3,Overweight
+437,40,Female,150,50,20,Underweight
+438,45,Male,190,100,31.2,Obese
+439,50,Female,140,40,16.7,Underweight
+440,55,,200,110,34.2,Obese
+441,60,,130,30,13.3,Underweight
+442,65,,210,120,37.2,Obese
+443,70,,120,20,10,Underweight
+444,18,,175,70,23.4,Normal Weight
+445,23,,160,50,20,Underweight
+446,28,,180,80,25.3,Normal Weight
+447,33,,150,60,22.5,Normal Weight
+448,38,,190,90,27.3,Overweight
+449,43,,140,50,20,Underweight
+450,48,,200,100,31.2,Obese
+451,53,,130,40,16.7,Underweight
+452,58,,210,110,34.2,Obese
+453,63,,120,30,13.3,Underweight
+454,68,,175,80,25.3,Normal Weight
+455,73,,160,60,22.5,Normal Weight
+456,78,,180,90,27.3,Overweight
+457,83,,150,50,20,Underweight
+458,88,,190,100,31.2,Obese
+459,93,,140,40,16.7,Underweight
+460,98,,200,110,34.2,Obese
+461,103,,130,30,13.3,Underweight
+462,108,,210,120,37.2,Obese
+463,19,,175,75,24.2,Normal Weight
+464,24,,160,55,21.2,Normal Weight
+465,29,,180,85,26.1,Overweight
+466,39,,190,95,27,Overweight
+467,44,,140,75,25,Overweight
+468,49,,200,105,28.9,Obese
+469,54,,130,85,27.5,Overweight
+470,59,,210,115,30.8,Obese
+471,64,,120,95,29.1,Overweight
+472,17,,175,65,22.7,Normal Weight
+473,22,,160,45,18.7,Underweight
+474,27,,180,75,24.2,Normal Weight
+475,32,,150,55,21.2,Normal Weight
+476,37,,190,85,26.1,Overweight
+477,42,,140,65,22.7,Normal Weight
+478,47,,200,95,27,Overweight
+479,52,,130,75,25,Overweight
+480,57,,210,105,28.9,Obese
+481,62,,120,85,27.5,Overweight
+482,67,,175,65,22.7,Normal Weight
+483,72,,160,45,18.7,Underweight
+484,77,,180,75,24.2,Normal Weight
+485,82,,150,55,21.2,Normal Weight
+486,87,,190,85,26.1,Overweight
+487,92,,140,65,22.7,Normal Weight
+488,97,,200,95,27,Overweight
+489,102,,130,75,25,Overweight
+490,107,,210,105,28.9,Obese
+491,112,,120,85,27.5,Overweight
+492,16,,175,55,21.2,Normal Weight
+493,21,,160,35,16.7,Underweight
+494,26,,180,65,22.7,Normal Weight
+495,31,,150,45,18.7,Underweight
+496,36,,190,75,24.2,Normal Weight
+497,41,,140,55,21.2,Normal Weight
+498,46,,200,85,26.1,Overweight
+499,51,,130,65,22.7,Normal Weight
+500,56,,210,95,27,Overweight
+501,61,,120,75,25,Overweight
+502,15,,175,45,18.7,Underweight
+503,20,,160,30,13.3,Underweight
+504,25,,180,55,21.2,Normal Weight
+505,30,,150,40,16.7,Underweight
+506,35,,190,65,22.7,Normal Weight
+507,40,,140,50,20,Underweight
+508,45,,200,75,24.2,Normal Weight
+509,50,,130,60,22.5,Normal Weight
+510,55,,210,85,26.1,Overweight
+511,60,,120,70,23.4,Normal Weight
+512,14,,175,35,16.7,Underweight
+513,19,,160,25,10,Underweight
+514,24,,180,45,18.7,Underweight
+515,29,Female,150,30,13.3,Underweight
+516,34,Male,190,55,21.2,Normal Weight
+517,13,Male,175,25,10,Underweight
+518,18,Female,160,20,8.3,Underweight
+519,23,Male,180,30,13.3,Underweight
+520,28,Female,150,25,10,Underweight
+521,33,Male,190,40,16.7,Underweight
+522,38,Female,140,35,16.7,Underweight
+523,43,Male,200,50,20,Underweight
+524,48,Female,130,40,16.7,Underweight
+525,53,Male,210,55,21.2,Normal Weight
+526,58,Female,120,35,16.7,Underweight
+527,12,Male,175,15,5.6,Underweight
+528,17,Female,160,15,5.6,Underweight
+529,22,Male,180,20,8.3,Underweight
+530,27,Female,150,20,8.3,Underweight
+531,32,Male,190,25,10,Underweight
+532,37,Female,140,25,10,Underweight
+533,42,Male,200,30,13.3,Underweight
+534,47,Female,130,30,13.3,Underweight
+535,52,Male,210,35,16.7,Underweight
+536,57,Female,120,25,10,Underweight
+537,11,Male,175,10,3.9,Underweight
+538,16,Female,160,10,3.9,Underweight
+539,21,Male,180,15,5.6,Underweight
+540,26,Female,150,15,5.6,Underweight
+541,31,Male,190,20,8.3,Underweight
+542,25,Male,175,80,25.3,Normal Weight
+543,30,Female,160,60,22.5,Normal Weight
+544,35,Male,180,90,27.3,Overweight
+545,40,Female,150,50,20,Underweight
+546,45,Male,190,100,31.2,Obese
+547,50,Female,140,40,16.7,Underweight
+548,55,,200,110,34.2,Obese
+549,60,,130,30,13.3,Underweight
+550,65,,210,120,37.2,Obese
+551,70,,120,20,10,Underweight
+552,18,,175,70,23.4,Normal Weight
+553,23,,160,50,20,Underweight
+554,28,,180,80,25.3,Normal Weight
+555,33,,150,60,22.5,Normal Weight
+556,38,,190,90,27.3,Overweight
+557,43,,140,50,20,Underweight
+558,48,,200,100,31.2,Obese
+559,53,,130,40,16.7,Underweight
+560,58,,210,110,34.2,Obese
+561,63,,120,30,13.3,Underweight
+562,68,,175,80,25.3,Normal Weight
+563,73,,160,60,22.5,Normal Weight
+564,78,,180,90,27.3,Overweight
+565,83,,150,50,20,Underweight
+566,88,,190,100,31.2,Obese
+567,93,,140,40,16.7,Underweight
+568,98,,200,110,34.2,Obese
+569,103,,130,30,13.3,Underweight
+570,108,,210,120,37.2,Obese
+571,19,,175,75,24.2,Normal Weight
+572,24,,160,55,21.2,Normal Weight
+573,29,,180,85,26.1,Overweight
+574,39,,190,95,27,Overweight
+575,44,,140,75,25,Overweight
+576,49,,200,105,28.9,Obese
+577,54,,130,85,27.5,Overweight
+578,59,,210,115,30.8,Obese
+579,64,,120,95,29.1,Overweight
+580,17,,175,65,22.7,Normal Weight
+581,22,,160,45,18.7,Underweight
+582,27,,180,75,24.2,Normal Weight
+583,32,,150,55,21.2,Normal Weight
+584,37,,190,85,26.1,Overweight
+585,42,,140,65,22.7,Normal Weight
+586,47,,200,95,27,Overweight
+587,52,,130,75,25,Overweight
+588,57,,210,105,28.9,Obese
+589,62,,120,85,27.5,Overweight
+590,67,,175,65,22.7,Normal Weight
+591,72,,160,45,18.7,Underweight
+592,77,,180,75,24.2,Normal Weight
+593,82,,150,55,21.2,Normal Weight
+594,87,,190,85,26.1,Overweight
+595,92,,140,65,22.7,Normal Weight
+596,97,,200,95,27,Overweight
+597,102,,130,75,25,Overweight
+598,107,,210,105,28.9,Obese
+599,112,,120,85,27.5,Overweight
+600,16,,175,55,21.2,Normal Weight
+601,21,,160,35,16.7,Underweight
+602,26,,180,65,22.7,Normal Weight
+603,31,,150,45,18.7,Underweight
+604,36,,190,75,24.2,Normal Weight
+605,41,,140,55,21.2,Normal Weight
+606,46,,200,85,26.1,Overweight
+607,51,,130,65,22.7,Normal Weight
+608,56,,210,95,27,Overweight
+609,61,,120,75,25,Overweight
+610,15,,175,45,18.7,Underweight
+611,20,,160,30,13.3,Underweight
+612,25,,180,55,21.2,Normal Weight
+613,30,,150,40,16.7,Underweight
+614,35,,190,65,22.7,Normal Weight
+615,40,,140,50,20,Underweight
+616,45,,200,75,24.2,Normal Weight
+617,50,,130,60,22.5,Normal Weight
+618,55,,210,85,26.1,Overweight
+619,60,,120,70,23.4,Normal Weight
+620,14,,175,35,16.7,Underweight
+621,19,,160,25,10,Underweight
+622,24,,180,45,18.7,Underweight
+623,29,Female,150,30,13.3,Underweight
+624,34,Male,190,55,21.2,Normal Weight
+625,13,Male,175,25,10,Underweight
+626,18,Female,160,20,8.3,Underweight
+627,23,Male,180,30,13.3,Underweight
+628,28,Female,150,25,10,Underweight
+629,33,Male,190,40,16.7,Underweight
+630,38,Female,140,35,16.7,Underweight
+631,43,Male,200,50,20,Underweight
+632,48,Female,130,40,16.7,Underweight
+633,53,Male,210,55,21.2,Normal Weight
+634,58,Female,120,35,16.7,Underweight
+635,12,Male,175,15,5.6,Underweight
+636,17,Female,160,15,5.6,Underweight
+637,22,Male,180,20,8.3,Underweight
+638,27,Female,150,20,8.3,Underweight
+639,32,Male,190,25,10,Underweight
+640,37,Female,140,25,10,Underweight
+641,42,Male,200,30,13.3,Underweight
+642,47,Female,130,30,13.3,Underweight
+643,52,Male,210,35,16.7,Underweight
+644,57,Female,120,25,10,Underweight
+645,11,Male,175,10,3.9,Underweight
+646,16,Female,160,10,3.9,Underweight
+647,21,Male,180,15,5.6,Underweight
+648,26,Female,150,15,5.6,Underweight
+649,31,Male,190,20,8.3,Underweight
+650,25,Male,175,80,25.3,Normal Weight
+651,30,Female,160,60,22.5,Normal Weight
+652,35,Male,180,90,27.3,Overweight
+653,40,Female,150,50,20,Underweight
+654,45,Male,190,100,31.2,Obese
+655,50,Female,140,40,16.7,Underweight
+656,55,,200,110,34.2,Obese
+657,60,,130,30,13.3,Underweight
+658,65,,210,120,37.2,Obese
+659,70,,120,20,10,Underweight
+660,18,,175,70,23.4,Normal Weight
+661,23,,160,50,20,Underweight
+662,28,,180,80,25.3,Normal Weight
+663,33,,150,60,22.5,Normal Weight
+664,38,,190,90,27.3,Overweight
+665,43,,140,50,20,Underweight
+666,48,,200,100,31.2,Obese
+667,53,,130,40,16.7,Underweight
+668,58,,210,110,34.2,Obese
+669,63,,120,30,13.3,Underweight
+670,68,,175,80,25.3,Normal Weight
+671,73,,160,60,22.5,Normal Weight
+672,78,,180,90,27.3,Overweight
+673,83,,150,50,20,Underweight
+674,88,,190,100,31.2,Obese
+675,93,,140,40,16.7,Underweight
+676,98,,200,110,34.2,Obese
+677,103,,130,30,13.3,Underweight
+678,108,,210,120,37.2,Obese
+679,19,,175,75,24.2,Normal Weight
+680,24,,160,55,21.2,Normal Weight
+681,29,,180,85,26.1,Overweight
+682,39,,190,95,27,Overweight
+683,44,,140,75,25,Overweight
+684,49,,200,105,28.9,Obese
+685,54,,130,85,27.5,Overweight
+686,59,,210,115,30.8,Obese
+687,64,,120,95,29.1,Overweight
+688,17,,175,65,22.7,Normal Weight
+689,22,,160,45,18.7,Underweight
+690,27,,180,75,24.2,Normal Weight
+691,32,,150,55,21.2,Normal Weight
+692,37,,190,85,26.1,Overweight
+693,42,,140,65,22.7,Normal Weight
+694,47,,200,95,27,Overweight
+695,52,,130,75,25,Overweight
+696,57,,210,105,28.9,Obese
+697,62,,120,85,27.5,Overweight
+698,67,,175,65,22.7,Normal Weight
+699,72,,160,45,18.7,Underweight
+700,77,,180,75,24.2,Normal Weight
+701,82,,150,55,21.2,Normal Weight
+702,87,,190,85,26.1,Overweight
+703,92,,140,65,22.7,Normal Weight
+704,97,,200,95,27,Overweight
+705,102,,130,75,25,Overweight
+706,107,,210,105,28.9,Obese
+707,112,,120,85,27.5,Overweight
+708,16,,175,55,21.2,Normal Weight
+709,21,,160,35,16.7,Underweight
+710,26,,180,65,22.7,Normal Weight
+711,31,,150,45,18.7,Underweight
+712,36,,190,75,24.2,Normal Weight
+713,41,,140,55,21.2,Normal Weight
+714,46,,200,85,26.1,Overweight
+715,51,,130,65,22.7,Normal Weight
+716,56,,210,95,27,Overweight
+717,61,,120,75,25,Overweight
+718,15,,175,45,18.7,Underweight
+719,20,,160,30,13.3,Underweight
+720,25,,180,55,21.2,Normal Weight
+721,30,,150,40,16.7,Underweight
+722,35,,190,65,22.7,Normal Weight
+723,40,,140,50,20,Underweight
+724,45,,200,75,24.2,Normal Weight
+725,50,,130,60,22.5,Normal Weight
+726,55,,210,85,26.1,Overweight
+727,60,,120,70,23.4,Normal Weight
+728,14,,175,35,16.7,Underweight
+729,19,,160,25,10,Underweight
+730,24,,180,45,18.7,Underweight
+731,29,Female,150,30,13.3,Underweight
+732,34,Male,190,55,21.2,Normal Weight
+733,13,Male,175,25,10,Underweight
+734,18,Female,160,20,8.3,Underweight
+735,23,Male,180,30,13.3,Underweight
+736,28,Female,150,25,10,Underweight
+737,33,Male,190,40,16.7,Underweight
+738,38,Female,140,35,16.7,Underweight
+739,43,Male,200,50,20,Underweight
+740,48,Female,130,40,16.7,Underweight
+741,53,Male,210,55,21.2,Normal Weight
+742,58,Female,120,35,16.7,Underweight
+743,12,Male,175,15,5.6,Underweight
+744,17,Female,160,15,5.6,Underweight
+745,22,Male,180,20,8.3,Underweight
+746,27,Female,150,20,8.3,Underweight
+747,32,Male,190,25,10,Underweight
+748,37,Female,140,25,10,Underweight
+749,42,Male,200,30,13.3,Underweight
+750,47,Female,130,30,13.3,Underweight
+751,52,Male,210,35,16.7,Underweight
+752,57,Female,120,25,10,Underweight
+753,11,Male,175,10,3.9,Underweight
+754,16,Female,160,10,3.9,Underweight
+755,21,Male,180,15,5.6,Underweight
+756,26,Female,150,15,5.6,Underweight
+757,31,Male,190,20,8.3,Underweight
+758,25,Male,175,80,25.3,Normal Weight
+759,30,Female,160,60,22.5,Normal Weight
+760,35,Male,180,90,27.3,Overweight
+761,40,Female,150,50,20,Underweight
+762,45,Male,190,100,31.2,Obese
+763,50,Female,140,40,16.7,Underweight
+764,55,,200,110,34.2,Obese
+765,60,,130,30,13.3,Underweight
+766,65,,210,120,37.2,Obese
+767,70,,120,20,10,Underweight
+768,18,,175,70,23.4,Normal Weight
+769,23,,160,50,20,Underweight
+770,28,,180,80,25.3,Normal Weight
+771,33,,150,60,22.5,Normal Weight
+772,38,,190,90,27.3,Overweight
+773,43,,140,50,20,Underweight
+774,48,,200,100,31.2,Obese
+775,53,,130,40,16.7,Underweight
+776,58,,210,110,34.2,Obese
+777,63,,120,30,13.3,Underweight
+778,68,,175,80,25.3,Normal Weight
+779,73,,160,60,22.5,Normal Weight
+780,78,,180,90,27.3,Overweight
+781,83,,150,50,20,Underweight
+782,88,,190,100,31.2,Obese
+783,93,,140,40,16.7,Underweight
+784,98,,200,110,34.2,Obese
+785,103,,130,30,13.3,Underweight
+786,108,,210,120,37.2,Obese
+787,19,,175,75,24.2,Normal Weight
+788,24,,160,55,21.2,Normal Weight
+789,29,,180,85,26.1,Overweight
+790,39,,190,95,27,Overweight
+791,44,,140,75,25,Overweight
+792,49,,200,105,28.9,Obese
+793,54,,130,85,27.5,Overweight
+794,59,,210,115,30.8,Obese
+795,64,,120,95,29.1,Overweight
+796,17,,175,65,22.7,Normal Weight
+797,22,,160,45,18.7,Underweight
+798,27,,180,75,24.2,Normal Weight
+799,32,,150,55,21.2,Normal Weight
+800,37,,190,85,26.1,Overweight
+801,42,,140,65,22.7,Normal Weight
+802,47,,200,95,27,Overweight
+803,52,,130,75,25,Overweight
+804,57,,210,105,28.9,Obese
+805,62,,120,85,27.5,Overweight
+806,67,,175,65,22.7,Normal Weight
+807,72,,160,45,18.7,Underweight
+808,77,,180,75,24.2,Normal Weight
+809,82,,150,55,21.2,Normal Weight
+810,87,,190,85,26.1,Overweight
+811,92,,140,65,22.7,Normal Weight
+812,97,,200,95,27,Overweight
+813,102,,130,75,25,Overweight
+814,107,,210,105,28.9,Obese
+815,112,,120,85,27.5,Overweight
+816,16,,175,55,21.2,Normal Weight
+817,21,,160,35,16.7,Underweight
+818,26,,180,65,22.7,Normal Weight
+819,31,,150,45,18.7,Underweight
+820,36,,190,75,24.2,Normal Weight
+821,41,,140,55,21.2,Normal Weight
+822,46,,200,85,26.1,Overweight
+823,51,,130,65,22.7,Normal Weight
+824,56,,210,95,27,Overweight
+825,61,,120,75,25,Overweight
+826,15,,175,45,18.7,Underweight
+827,20,,160,30,13.3,Underweight
+828,25,,180,55,21.2,Normal Weight
+829,30,,150,40,16.7,Underweight
+830,35,,190,65,22.7,Normal Weight
+831,40,,140,50,20,Underweight
+832,45,,200,75,24.2,Normal Weight
+833,50,,130,60,22.5,Normal Weight
+834,55,,210,85,26.1,Overweight
+835,60,,120,70,23.4,Normal Weight
+836,14,,175,35,16.7,Underweight
+837,19,,160,25,10,Underweight
+838,24,,180,45,18.7,Underweight
+839,29,Female,150,30,13.3,Underweight
+840,34,Male,190,55,21.2,Normal Weight
+841,13,Male,175,25,10,Underweight
+842,18,Female,,20,8.3,Underweight
+843,23,Male,,30,13.3,Underweight
+844,28,Female,,25,10,Underweight
+845,33,Male,,40,16.7,Underweight
+846,38,Female,,35,16.7,Underweight
+847,43,Male,,50,20,Underweight
+848,48,Female,,40,16.7,Underweight
+849,53,Male,,55,21.2,Normal Weight
+850,58,Female,,35,16.7,Underweight
+851,12,Male,,15,5.6,Underweight
+852,17,Female,,15,5.6,Underweight
+853,22,Male,,20,8.3,Underweight
+854,27,Female,,20,8.3,Underweight
+855,32,Male,,25,10,Underweight
+856,37,Female,,25,10,Underweight
+857,42,Male,,30,13.3,Underweight
+858,47,Female,130,30,13.3,Underweight
+859,52,Male,210,35,16.7,Underweight
+860,57,Female,120,25,10,Underweight
+861,11,Male,175,10,3.9,Underweight
+862,16,Female,160,10,3.9,Underweight
+863,21,Male,180,15,5.6,Underweight
+864,26,Female,150,15,5.6,Underweight
+865,31,Male,190,20,8.3,Underweight
