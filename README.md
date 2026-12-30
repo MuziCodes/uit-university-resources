@@ -5,7 +5,7 @@ A public, open-access archive of UIT University Software Engineering study mater
 > **Scope:** Semesters 1 through 6 course and instructor resources from Google Drive and Microsoft Teams are included, along with merged 6th Semester `SC&D` Labs 01–11 (`MuziCodes/sdc-labs`). Personal student submissions, non-baseline `SC&D` labs, and **FYP** are excluded.
 > **Original Google Drive Folder:** [Study Material on Google Drive](https://drive.google.com/drive/folders/1sXlR9PtsB-c4fALzomXNNjcmiEtYf0oZ)
 
-**Repository Summary:** 1148 files uploaded directly (1597.3 MB) + 3 files linked via `.link.txt` documents.
+**Repository Summary:** 1154 files uploaded directly (1598.0 MB) + 3 files linked via `.link.txt` documents.
 
 ## Semesters & Courses
 
@@ -52,10 +52,10 @@ A public, open-access archive of UIT University Software Engineering study mater
 - [SRE](./4th%20Semester%20%2825%20Fall%29/SRE) (10 files)
 
 ### [5th Semester (26 Spring)](./5th%20Semester%20%2826%20Spring%29)
-*174 files in repo (259.0 MB)*
+*180 files in repo (259.7 MB)*
 
 - [Computer Networks](./5th%20Semester%20%2826%20Spring%29/Computer%20Networks) (33 files)
-- [Operating Systems](./5th%20Semester%20%2826%20Spring%29/Operating%20Systems) (39 files)
+- [Operating Systems](./5th%20Semester%20%2826%20Spring%29/Operating%20Systems) (45 files)
 - [Probability & Statstics](./5th%20Semester%20%2826%20Spring%29/Probability%20%26%20Statstics) (12 files)
 - [SDA](./5th%20Semester%20%2826%20Spring%29/SDA) (36 files)
 - [SEE](./5th%20Semester%20%2826%20Spring%29/SEE) (54 files)
