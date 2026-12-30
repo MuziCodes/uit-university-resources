@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D Data Cube Lab</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#555;--card:#f4f6f8;--bd:#cfd6dd;--ac:#0f6e56;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15181c;--fg:#eee;--mut:#aab4bd;--card:#1f2429;--bd:#39424b;--ac:#4fd1a5}}
+:root[data-theme="dark"]{--bg:#15181c;--fg:#eee;--mut:#aab4bd;--card:#1f2429;--bd:#39424b;--ac:#4fd1a5}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:14px}
+h1{font-size:20px;margin:4px 0}p{margin:4px 0;color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.row b{min-width:78px;font-size:13px}
+button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--bd);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+button[aria-pressed="true"]{background:var(--ac);color:#fff;border-color:var(--ac)}
+button[aria-pressed="false"]{opacity:.55;text-decoration:line-through}
+.stage{height:440px;perspective:1100px;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none;cursor:grab;background:var(--card);border:1px solid var(--bd);border-radius:10px;user-select:none}
+.cube{position:relative;width:0;height:0;transform-style:preserve-3d}
+.c{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}
+.f{position:absolute;width:54px;height:54px;left:-27px;top:-27px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;border:1px solid #0f6e56;box-sizing:border-box;color:var(--fg)}
+.f0{transform:translateZ(27px)}.f1{transform:rotateY(180deg) translateZ(27px)}.f2{transform:rotateY(90deg) translateZ(27px)}.f3{transform:rotateY(-90deg) translateZ(27px)}.f4{transform:rotateX(90deg) translateZ(27px)}.f5{transform:rotateX(-90deg) translateZ(27px)}
+.c.sel .f{outline:3px solid #e8590c;outline-offset:-3px}
+.hl .c.in .f{background-color:rgba(232,89,12,.4)!important}
+#info{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:10px 12px;margin-top:8px;min-height:44px}
+label{font-size:13px}input[type=range]{width:160px}
+.map{font-size:13px;color:var(--mut)}
+</style></head>
+<body><main>
+<h1>3D Data Cube Lab</h1>
+<p>Sales by Item × Quarter × City. Drag to rotate. Use Explode and the layer buttons to reveal hidden cells, then click a cube to read its value.</p>
+<div class="stage" id="stage"><div class="cube" id="cube"></div></div>
+<div class="row"><b>View</b>
+<button id="vDef">Default</button><button id="vFront">Front</button><button id="vTop">Top</button><button id="vRight">Right</button><button id="vBack">Back</button>
+<label>Explode <input type="range" id="ex" min="0" max="100" value="0"></label>
+<label><input type="checkbox" id="hl"> Highlight hidden cells</label><button id="reset">Reset all</button></div>
+<div class="row"><b>Items</b><span id="gI"></span></div>
+<div class="row"><b>Quarters</b><span id="gQ"></span></div>
+<div class="row"><b>Cities</b><span id="gC"></span></div>
+<div id="info">Click a cube to read its value.</div>
+<p class="map">Axes: left→right = Quarter (Q1–Q4); top→bottom = Item; front→back = City (Vancouver → Chicago). Default view shows the front, top and right faces; all other cells are inside.</p>
+</main>
+<script>
+var V=[[[605,680,812,927],[825,952,1023,1038],[14,31,30,38],[400,512,501,580]],[[694,758,981,1019],[979,1099,1122,1226],[15,36,33,42],[466,636,556,654]],[[877,1035,1167,1295],[1261,1254,1536,1424],[19,41,41,57],[539,737,727,807]],[[793,822,981,1148],[1103,1223,1290,1368],[18,39,41,51],[499,674,654,799]]];
+var IT=['Home Ent.','Computer','Phone','Security'],QS=['Q1','Q2','Q3','Q4'],CT=['Vancouver','Toronto','New York','Chicago'];
+var cube=document.getElementById('cube'),stage=document.getElementById('stage'),info=document.getElementById('info');
+var rx=-25,ry=-35,ex=0,sel=null,hid={I:{},Q:{},C:{}},cells=[];
+for(var k=0;k<4;k++)for(var j=0;j<4;j++)for(var i=0;i<4;i++){
+  var v=V[k][j][i],d=document.createElement('div');d.className='c'+((k>0&&j>0&&i<3)?' in':'');
+  var bg='rgba(29,158,117,'+(0.2+0.6*v/1540).toFixed(2)+')';
+  for(var f=0;f<6;f++){var s=document.createElement('div');s.className='f f'+f;s.style.background=bg;s.textContent=v;d.appendChild(s)}
+  cube.appendChild(d);cells.push({el:d,i:i,j:j,k:k,v:v});
+}
+function draw(){
+  var S=60+ex*0.45,sc=Math.min(1,stage.clientWidth/560);
+  cube.style.transform='scale('+sc+') rotateX('+rx+'deg) rotateY('+ry+'deg)';
+  cells.forEach(function(c){
+    c.el.style.display=(hid.I[c.j]||hid.Q[c.i]||hid.C[c.k])?'none':'';
+    c.el.style.transform='translate3d('+((c.i-1.5)*S)+'px,'+((c.j-1.5)*S)+'px,'+((1.5-c.k)*S)+'px)';
+  });
+}
+function chips(id,arr,key){
+  var box=document.getElementById(id);box.innerHTML='';
+  arr.forEach(function(n,x){var b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed','true');
+    b.onclick=function(){hid[key][x]=!hid[key][x];b.setAttribute('aria-pressed',hid[key][x]?'false':'true');draw()};box.appendChild(b)});
+}
+chips('gI',IT,'I');chips('gQ',QS,'Q');chips('gC',CT,'C');
+function view(a,b){rx=a;ry=b;draw()}
+document.getElementById('vDef').onclick=function(){view(-25,-35)};
+document.getElementById('vFront').onclick=function(){view(0,0)};
+document.getElementById('vTop').onclick=function(){view(-90,0)};
+document.getElementById('vRight').onclick=function(){view(0,-90)};
+document.getElementById('vBack').onclick=function(){view(0,180)};
+document.getElementById('ex').oninput=function(){ex=+this.value;draw()};
+document.getElementById('hl').onchange=function(){cube.classList.toggle('hl',this.checked)};
+document.getElementById('reset').onclick=function(){
+  hid={I:{},Q:{},C:{}};ex=0;document.getElementById('ex').value=0;document.getElementById('hl').checked=false;cube.classList.remove('hl');
+  chips('gI',IT,'I');chips('gQ',QS,'Q');chips('gC',CT,'C');
+  if(sel){sel.el.classList.remove('sel');sel=null}info.textContent='Click a cube to read its value.';view(-25,-35)};
+var dn=false,moved=false,sx=0,sy=0;
+stage.addEventListener('pointerdown',function(e){dn=true;moved=false;sx=e.clientX;sy=e.clientY;stage.style.cursor='grabbing'});
+window.addEventListener('pointermove',function(e){if(!dn)return;var dx=e.clientX-sx,dy=e.clientY-sy;
+  if(Math.abs(dx)+Math.abs(dy)>3)moved=true;ry+=dx*0.5;rx=Math.max(-90,Math.min(90,rx-dy*0.5));sx=e.clientX;sy=e.clientY;draw()});
+window.addEventListener('pointerup',function(){dn=false;stage.style.cursor='grab'});
+stage.addEventListener('click',function(e){
+  if(moved)return;var t=e.target.closest('.c');if(!t)return;
+  var c=cells.filter(function(x){return x.el===t})[0];
+  if(sel)sel.el.classList.remove('sel');sel=c;t.classList.add('sel');
+  var vis=(c.k==0||c.j==0||c.i==3)?'Visible in the default view ('+(c.k==0?'front':c.j==0?'top':'right')+' face).':'Hidden inside the cube in the default view.';
+  info.innerHTML='<b>'+IT[c.j]+' · '+QS[c.i]+' · '+CT[c.k]+' = '+c.v+'</b><br>'+vis;
+});
+window.addEventListener('resize',draw);draw();
+</script></body></html>

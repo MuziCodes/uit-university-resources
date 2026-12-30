@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hierarchy Cube Lab</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#555;--card:#f4f6f8;--bd:#cfd6dd;--ac:#0f6e56;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15181c;--fg:#eee;--mut:#aab4bd;--card:#1f2429;--bd:#39424b;--ac:#4fd1a5}}
+:root[data-theme="dark"]{--bg:#15181c;--fg:#eee;--mut:#aab4bd;--card:#1f2429;--bd:#39424b;--ac:#4fd1a5}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:14px}
+h1{font-size:20px;margin:4px 0}p{margin:4px 0;color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.row b{min-width:92px;font-size:13px}
+button,select{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--bd);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+button[aria-pressed="true"]{background:var(--ac);color:#fff;border-color:var(--ac)}
+button[aria-pressed="false"]{opacity:.55;text-decoration:line-through}
+button.lv[aria-pressed="false"]{opacity:1;text-decoration:none}
+.stage{height:440px;perspective:1200px;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none;cursor:grab;background:var(--card);border:1px solid var(--bd);border-radius:10px;user-select:none}
+.cube{position:relative;width:0;height:0;transform-style:preserve-3d}
+.c{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}
+.f{position:absolute;width:54px;height:54px;left:-27px;top:-27px;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:600;border:1px solid #0f6e56;box-sizing:border-box;color:var(--fg)}
+.f0{transform:translateZ(27px)}.f1{transform:rotateY(180deg) translateZ(27px)}.f2{transform:rotateY(90deg) translateZ(27px)}.f3{transform:rotateY(-90deg) translateZ(27px)}.f4{transform:rotateX(90deg) translateZ(27px)}.f5{transform:rotateX(-90deg) translateZ(27px)}
+.c.sel .f{outline:3px solid #e8590c;outline-offset:-3px}
+#info{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:10px 12px;margin-top:8px;min-height:44px}
+label{font-size:13px}input[type=range]{width:150px}.map{font-size:13px}
+</style></head>
+<body><main>
+<h1>Hierarchy Cube Lab: roll-up and drill-down</h1>
+<p>Pick a level on each axis and watch the cube shrink (roll-up) or grow (drill-down). The grand total never changes. Drag to rotate; click a cube to read it.</p>
+<div class="stage" id="stage"><div class="cube" id="cube"></div></div>
+<div class="row"><b>Location (z)</b><span id="lL"></span></div>
+<div class="row"><b>Item (y)</b><span id="lI"></span></div>
+<div class="row"><b>Time (x)</b><span id="lT"></span><select id="yr"><option value="0">2024</option><option value="1" selected>2025</option></select></div>
+<div class="row"><b>View</b><button id="vDef">Default</button><button id="vFront">Front</button><button id="vTop">Top</button><button id="vRight">Right</button>
+<label>Explode <input type="range" id="ex" min="0" max="100" value="0"></label><button id="reset">Reset</button></div>
+<div class="row"><b>Show / hide</b><span id="gX"></span></div><div class="row"><b></b><span id="gY"></span></div><div class="row"><b></b><span id="gZ"></span></div>
+<div id="info">Click a cube to read its value.</div>
+<p class="map" id="map"></p>
+</main>
+<script>
+var B=[[[305,325,331,384,322,361,360,401],[207,247,253,292,263,258,264,322],[504,544,557,662,532,569,580,696],[215,238,250,305,240,266,266,302],[358,404,433,480,414,449,468,516],[267,302,299,349,304,319,314,368],[169,202,194,223,189,209,210,261],[143,153,161,189,148,159,178,198]],[[391,428,444,547,401,452,500,581],[296,339,324,413,329,335,355,431],[660,694,750,839,704,723,814,1007],[294,305,327,397,325,356,369,441],[506,566,561,686,556,615,626,681],[370,380,405,466,408,445,435,523],[239,248,268,322,247,266,289,338],[179,209,196,252,190,216,214,256]],[[256,285,288,344,274,317,339,387],[198,225,219,254,222,229,232,290],[447,462,469,571,467,537,535,631],[199,217,221,249,213,246,243,300],[340,373,397,450,348,372,402,485],[246,274,289,321,247,269,299,360],[163,167,169,199,169,183,185,221],[114,127,141,167,130,144,154,183]],[[490,511,543,649,545,622,586,746],[367,413,410,533,371,427,428,544],[801,926,898,1098,891,1006,1012,1194],[360,396,425,478,391,425,451,530],[670,677,705,817,652,712,786,889],[444,499,542,602,471,538,554,643],[293,326,331,395,329,363,366,424],[224,248,246,296,246,252,277,304]],[[365,375,403,492,407,438,420,539],[269,305,293,376,278,324,340,390],[612,646,672,831,673,709,741,872],[258,296,300,372,294,316,321,400],[447,484,506,593,514,526,531,640],[333,339,372,445,370,372,420,494],[201,225,249,283,234,247,271,314],[160,181,189,223,182,194,218,239]],[[427,470,456,596,468,512,506,595],[317,343,358,434,348,397,413,466],[738,798,784,992,780,795,840,1018],[309,362,374,435,348,378,384,434],[557,564,595,758,559,653,660,803],[380,416,456,526,440,435,466,574],[258,266,290,338,270,283,297,354],[191,220,223,262,213,239,248,283]],[[233,252,266,302,244,284,260,328],[169,196,192,218,187,203,198,262],[368,412,456,509,408,433,438,588],[168,191,197,223,182,213,215,257],[274,303,315,399,310,332,328,418],[209,231,252,267,226,247,244,289],[132,143,153,176,148,152,150,200],[109,118,127,134,110,123,124,150]],[[187,211,230,251,200,234,227,290],[144,168,172,203,157,182,176,207],[325,351,357,436,363,405,404,492],[153,164,166,190,156,160,174,216],[255,258,286,325,276,299,315,349],[176,199,208,239,202,205,228,242],[115,130,128,158,129,126,142,154],[90,96,97,119,93,111,112,126]],[[331,392,384,405,335,391,393,472],[255,286,289,325,268,282,308,348],[544,591,639,677,566,636,678,812],[248,271,272,338,268,285,300,375],[404,465,465,546,436,490,504,609],[315,341,341,427,344,360,369,435],[186,215,223,268,205,212,240,276],[152,168,174,195,161,180,178,205]]];
+var LOC=[['Vancouver','British Columbia','Canada'],['Toronto','Ontario','Canada'],['Montreal','Quebec','Canada'],['New York','New York State','USA'],['Chicago','Illinois','USA'],['Los Angeles','California','USA'],['Ottawa','Ontario','Canada'],['Buffalo','New York State','USA'],['San Francisco','California','USA']];
+var ITM=[['TV','Home Entertainment','Consumer Electronics'],['Speaker','Home Entertainment','Consumer Electronics'],['Smartphone','Phones','Consumer Electronics'],['Tablet','Phones','Consumer Electronics'],['Laptop','Computers','Office and Safety'],['Monitor','Computers','Office and Safety'],['Camera','Security','Office and Safety'],['Alarm System','Security','Office and Safety']];
+var LN=['City','Province/State','Country'],IN=['Item','Type','Category'],TN=['Quarter','Year'];
+var cube=document.getElementById('cube'),stage=document.getElementById('stage'),info=document.getElementById('info');
+var ll=1,il=1,tl=0,yr=1,ex=0,rx=-25,ry=-35,sel=null,hid={X:{},Y:{},Z:{}},cells=[],ext=1;
+function uniq(arr,l){var m=[];arr.forEach(function(r){if(m.indexOf(r[l])<0)m.push(r[l])});return m}
+function build(){
+  cube.innerHTML='';cells=[];sel=null;hid={X:{},Y:{},Z:{}};
+  var Z=uniq(LOC,ll),Y=uniq(ITM,il),X=tl==0?['Q1','Q2','Q3','Q4']:['2024','2025'];
+  var zi=LOC.map(function(r){return Z.indexOf(r[ll])}),yi=ITM.map(function(r){return Y.indexOf(r[il])});
+  var V=Z.map(function(){return Y.map(function(){return X.map(function(){return 0})})}),tot=0;
+  for(var c=0;c<9;c++)for(var i=0;i<8;i++)for(var q=0;q<8;q++){
+    var x=tl==0?((q>>2)==yr?(q&3):-1):(q>>2);if(x<0)continue;V[zi[c]][yi[i]][x]+=B[c][i][q];tot+=B[c][i][q]}
+  var mx=0;V.forEach(function(a){a.forEach(function(b){b.forEach(function(v){if(v>mx)mx=v})})});
+  Z.forEach(function(zn,z){Y.forEach(function(yn,y){X.forEach(function(xn,x){
+    var v=V[z][y][x],d=document.createElement('div');d.className='c';
+    var bg='rgba(29,158,117,'+(0.18+0.62*v/mx).toFixed(2)+')';
+    for(var f=0;f<6;f++){var s=document.createElement('div');s.className='f f'+f;s.style.background=bg;s.textContent=v;d.appendChild(s)}
+    cube.appendChild(d);cells.push({el:d,x:x,y:y,z:z,v:v,xn:xn,yn:yn,zn:zn})})})});
+  ext={nx:X.length,ny:Y.length,nz:Z.length};
+  chips('gX',X,'X','Time');chips('gY',Y,'Y','Item');chips('gZ',Z,'Z','Location');
+  document.getElementById('map').innerHTML='<b>'+X.length+' × '+Y.length+' × '+Z.length+' = '+cells.length+' cells.</b> Grand total = <b>'+tot.toLocaleString()+'</b> units (identical at every level, because the hierarchies are strict, covering and onto). x = Time ('+TN[tl]+(tl==0?' '+(2024+yr):'')+'), y = Item ('+IN[il]+'), z = Location ('+LN[ll]+'), front to back in table order.';
+  info.textContent='Click a cube to read its value.';draw();
+}
+function draw(){
+  var S=60+ex*0.45,e=Math.max(ext.nx,ext.ny,ext.nz)*S,sc=Math.min(1,400/e,stage.clientWidth/(e*1.1));
+  cube.style.transform='scale('+sc+') rotateX('+rx+'deg) rotateY('+ry+'deg)';
+  cells.forEach(function(c){
+    c.el.style.display=(hid.X[c.x]||hid.Y[c.y]||hid.Z[c.z])?'none':'';
+    c.el.style.transform='translate3d('+((c.x-(ext.nx-1)/2)*S)+'px,'+((c.y-(ext.ny-1)/2)*S)+'px,'+(((ext.nz-1)/2-c.z)*S)+'px)'})}
+function chips(id,arr,key,nm){var box=document.getElementById(id);box.innerHTML='';
+  arr.forEach(function(n,k){var b=document.createElement('button');b.textContent=n;b.title=nm;b.setAttribute('aria-pressed','true');
+    b.onclick=function(){hid[key][k]=!hid[key][k];b.setAttribute('aria-pressed',hid[key][k]?'false':'true');draw()};box.appendChild(b)})}
+function levels(id,names,get,set){var box=document.getElementById(id);box.innerHTML='';
+  names.forEach(function(n,k){var b=document.createElement('button');b.className='lv';b.textContent=n;b.setAttribute('aria-pressed',get()==k?'true':'false');
+    b.onclick=function(){set(k);[].forEach.call(box.children,function(o,j){o.setAttribute('aria-pressed',j==k?'true':'false')});build()};box.appendChild(b)})}
+levels('lL',LN,function(){return ll},function(k){ll=k});levels('lI',IN,function(){return il},function(k){il=k});levels('lT',TN,function(){return tl},function(k){tl=k});
+document.getElementById('yr').onchange=function(){yr=+this.value;build()};
+function view(a,b){rx=a;ry=b;draw()}
+document.getElementById('vDef').onclick=function(){view(-25,-35)};document.getElementById('vFront').onclick=function(){view(0,0)};
+document.getElementById('vTop').onclick=function(){view(-90,0)};document.getElementById('vRight').onclick=function(){view(0,-90)};
+document.getElementById('ex').oninput=function(){ex=+this.value;draw()};
+document.getElementById('reset').onclick=function(){ll=1;il=1;tl=0;yr=1;ex=0;document.getElementById('ex').value=0;document.getElementById('yr').value=1;
+  levels('lL',LN,function(){return ll},function(k){ll=k});levels('lI',IN,function(){return il},function(k){il=k});levels('lT',TN,function(){return tl},function(k){tl=k});rx=-25;ry=-35;build()};
+var dn=false,moved=false,sx=0,sy=0;
+stage.addEventListener('pointerdown',function(e){dn=true;moved=false;sx=e.clientX;sy=e.clientY;stage.style.cursor='grabbing'});
+window.addEventListener('pointermove',function(e){if(!dn)return;var dx=e.clientX-sx,dy=e.clientY-sy;if(Math.abs(dx)+Math.abs(dy)>3)moved=true;
+  ry+=dx*0.5;rx=Math.max(-90,Math.min(90,rx-dy*0.5));sx=e.clientX;sy=e.clientY;draw()});
+window.addEventListener('pointerup',function(){dn=false;stage.style.cursor='grab'});
+stage.addEventListener('click',function(e){if(moved)return;var t=e.target.closest('.c');if(!t)return;
+  var c=cells.filter(function(x){return x.el===t})[0];if(sel)sel.el.classList.remove('sel');sel=c;t.classList.add('sel');
+  info.innerHTML='<b>'+c.zn+' ('+LN[ll]+') · '+c.yn+' ('+IN[il]+') · '+c.xn+(tl==0?' '+(2024+yr):'')+' = '+c.v.toLocaleString()+' units</b>'});
+window.addEventListener('resize',draw);build();
+</script></body></html>
