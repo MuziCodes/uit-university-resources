@@ -1,0 +1,126 @@
+digraph ClassDiagram {
+    graph [
+        label="UIT Smart University Timetable Generator — Closed Layered Class Diagram"
+        labelloc="t"
+        fontsize=18
+        fontname="Helvetica"
+        rankdir=TB
+        pad="0.4"
+        nodesep="0.35"
+        ranksep="0.65"
+        bgcolor="#FFFFFF"
+    ];
+    node [shape=record, fontname="Helvetica", fontsize=10, style=filled, fillcolor="#FFFFFF"];
+    edge [fontname="Helvetica", fontsize=9, color="#3F4254"];
+
+    // Presentation Layer
+    subgraph cluster_ui {
+        label="Presentation Layer (src/ui/, src/main.py, src/cli.py)";
+        style="rounded,filled";
+        fillcolor="#EEF2FF";
+        color="#0851A0";
+        penwidth=1.8;
+
+        MainWindow [fillcolor="#FFFFFF", label="{MainWindow (QMainWindow)|- _service: SchedulerService\l- _ai_service: AITimetableService\l- timetable_table: TimetableGridWidget\l- crud_workspace: CrudWorkspaceWidget\l- ai_panel: AIPanelWidget\l- _observer: _MainWindowObserver\l|+ refresh_all()\l+ apply_theme(theme)\l+ load_file(path) / save_to_path(path)\l+ closeEvent(event)\l}"];
+        _MainWindowObserver [fillcolor="#FFFFFF", label="{_MainWindowObserver|- _window: MainWindow\l|+ on_timetable_changed(tt, event)\l}"];
+        CLIApp [fillcolor="#FFFFFF", label="{CLI (src/cli.py)||+ main(argv)\l- _handle_validate(args, ...)\l- _handle_generate(args, ...)\l- _handle_edit(args, ...)\l- _handle_export(args, ...)\l- _handle_import_pdf(args, ...)\l- _handle_ai_propose(args, ...)\l- _handle_crud(args, ...)\l}"];
+    }
+
+    // Core & Application Layer
+    subgraph cluster_core {
+        label="Core Application Layer (src/core/)";
+        style="rounded,filled";
+        fillcolor="#E0F2FE";
+        color="#0851A0";
+        penwidth=1.8;
+
+        SchedulerService [fillcolor="#FFFFFF", label="{SchedulerService (Facade)|+ dataset: ScheduleDataset\l+ timetable: Timetable\l+ validator: ConstraintValidator\l+ undo_redo: TimetableUndoRedo\l+ observers: list[TimetableObserver]\l|+ generate(strategy, optimize, seed)\l+ edit_entry(entry_id, ...)\l+ add_entry(entry)\l+ remove_entry(entry_id)\l+ approve_timetable()\l+ undo() / redo()\l+ filter_entries(...)\l}"];
+        ConstraintValidator [fillcolor="#FFFFFF", label="{ConstraintValidator|+ rules: tuple[ConstraintRule, ...]\l|+ validate_timetable(tt, ds)\l+ validate_candidate_entry(...)\l+ build_occupancy_matrix(tt, ds)\l+ is_valid(tt, ds)\l+ score_soft_constraints(tt, ds)\l}"];
+        SchedulingStrategy [fillcolor="#FFFFFF", label="{\<\<abstract\>\>\nSchedulingStrategy|+ name: str\l|+ generate(dataset, seed)\l}"];
+        CSPBacktrackingStrategy [fillcolor="#FFFFFF", label="{CSPBacktrackingStrategy||+ generate(dataset, seed)\l}"];
+        GreedyHeuristicStrategy [fillcolor="#FFFFFF", label="{GreedyHeuristicStrategy||+ generate(dataset, seed)\l}"];
+        SimulatedAnnealingOptimizer [fillcolor="#FFFFFF", label="{SimulatedAnnealingOptimizer||+ generate(dataset, seed)\l+ optimize(tt, ds, max_iterations, seed)\l}"];
+        TimetableObserver [fillcolor="#FFFFFF", label="{\<\<interface\>\>\nTimetableObserver||+ on_timetable_changed(tt, event)\l}"];
+    }
+
+    // AI Layer
+    subgraph cluster_ai {
+        label="AI Enhancement Layer (src/ai/)";
+        style="rounded,filled";
+        fillcolor="#F3E8FF";
+        color="#7E22CE";
+        penwidth=1.8;
+
+        AITimetableService [fillcolor="#FFFFFF", label="{AITimetableService|+ provider: AIProvider\l+ fallback_provider: AIProvider\l+ validator: ConstraintValidator\l|+ propose_nl_edit(prompt, tt, ds)\l+ propose_generated_timetable(ds, prefs)\l+ propose_optimizations(tt, ds, goal)\l+ apply_reviewed_proposal(review, svc, confirmed)\l}"];
+        AIProvider [fillcolor="#FFFFFF", label="{\<\<abstract\>\>\nAIProvider|+ name: str\l|+ propose_nl_edit(...)\l+ propose_generated_timetable(...)\l+ propose_optimizations(...)\l+ test_connection()\l}"];
+        GeminiAIProvider [fillcolor="#FFFFFF", label="{GeminiAIProvider|- _explicit_api_key: str \| None\l- _models: tuple[str, ...]\l|+ test_connection()\l}"];
+        LocalDeterministicAIProvider [fillcolor="#FFFFFF", label="{LocalDeterministicAIProvider||+ test_connection()\l}"];
+        SecretManager [fillcolor="#FFFFFF", label="{SecretManager||+ get_gemini_api_key()\l+ save_gemini_api_key()\l+ clear_gemini_api_key()\l+ redact_secrets(text)\l}"];
+    }
+
+    // Services Layer
+    subgraph cluster_services {
+        label="Persistence, Export & PDF Ingestion Layer (src/services/)";
+        style="rounded,filled";
+        fillcolor="#ECFDF5";
+        color="#047857";
+        penwidth=1.8;
+
+        JSONTimetableRepository [fillcolor="#FFFFFF", label="{JSONTimetableRepository||+ save(path, ds, tt, validator)\l+ load(path)\l+ save_checkpoint() / load_checkpoint()\l}"];
+        SQLiteTimetableRepository [fillcolor="#FFFFFF", label="{SQLiteTimetableRepository||+ save(db_path, ds, tt, validator)\l+ load(db_path)\l}"];
+        CSVExporter [fillcolor="#FFFFFF", label="{CSVExporter||+ export(path, tt, ds, mode, section_id)\l}"];
+        PDFExporter [fillcolor="#FFFFFF", label="{PDFExporter||+ export(path, tt, ds, section_id, title)\l}"];
+        EduSmartzPDFAdapter [fillcolor="#FFFFFF", label="{EduSmartzPDFAdapter||+ import_pdf(pdf_path)\l+ import_directory(dir_path)\l}"];
+    }
+
+    // Domain & ADT Layer
+    subgraph cluster_models {
+        label="Domain & Formal ADT Layer (src/models/) — Zero GUI/Network Imports";
+        style="rounded,filled";
+        fillcolor="#FFFBEB";
+        color="#C89B3C";
+        penwidth=1.8;
+
+        ScheduleDataset [fillcolor="#FFFFFF", label="{ScheduleDataset|+ courses: dict[str, Course]\l+ instructors: dict[str, Instructor]\l+ classrooms: dict[str, Classroom]\l+ sections: dict[str, StudentSection]\l+ time_slots: dict[str, TimeSlot]\l+ working_days: list[str]\l+ policy: SchedulePolicy\l|+ clone() / to_dict() / from_dict()\l+ validate_references()\l}"];
+        Timetable [fillcolor="#FFFFFF", label="{Timetable|+ timetable_id: str\l+ entries: list[TimetableEntry]\l+ status: TimetableStatus\l+ term: str\l|+ clone() / get_entry(id)\l+ to_dict() / from_dict()\l}"];
+        ValueObjects [fillcolor="#FFFFFF", label="{\<\<frozen dataclasses\>\>\nTimeSlot, Conflict, SoftMetrics, AIEditProposal|+ overlaps(other)\l+ is_error / is_warning\l}"];
+        SparseOccupancyMatrix [fillcolor="#FFFFFF", label="{SparseOccupancyMatrix (ADT)|+ from_timetable(tt, ds)\l+ set() / clear() / get()\l+ has_conflict(key, slot)\l+ transpose() / copy()\l}"];
+        TimetableUndoRedo [fillcolor="#FFFFFF", label="{TimetableUndoRedo (ADT)|- _undo_stack: list[TimetableCommand]\l- _redo_stack: list[TimetableCommand]\l|+ execute(cmd) / undo() / redo()\l+ can_undo / can_redo\l}"];
+    }
+
+    // Inheritance
+    CSPBacktrackingStrategy -> SchedulingStrategy [arrowhead=empty];
+    GreedyHeuristicStrategy -> SchedulingStrategy [arrowhead=empty];
+    SimulatedAnnealingOptimizer -> SchedulingStrategy [arrowhead=empty];
+    GeminiAIProvider -> AIProvider [arrowhead=empty];
+    LocalDeterministicAIProvider -> AIProvider [arrowhead=empty];
+    _MainWindowObserver -> TimetableObserver [arrowhead=empty];
+
+    // Key Dependencies & Compositions
+    MainWindow -> _MainWindowObserver [label="owns"];
+    MainWindow -> SchedulerService [label="uses"];
+    MainWindow -> AITimetableService [label="uses"];
+    MainWindow -> JSONTimetableRepository [label="uses"];
+    MainWindow -> SQLiteTimetableRepository [label="uses"];
+    MainWindow -> CSVExporter [label="uses"];
+    MainWindow -> PDFExporter [label="uses"];
+    MainWindow -> EduSmartzPDFAdapter [label="uses"];
+    CLIApp -> SchedulerService [label="uses"];
+    CLIApp -> AITimetableService [label="uses"];
+
+    SchedulerService -> ConstraintValidator [label="has-a"];
+    SchedulerService -> TimetableUndoRedo [label="has-a"];
+    SchedulerService -> SchedulingStrategy [label="delegates"];
+    SchedulerService -> ScheduleDataset [label="manages"];
+    SchedulerService -> Timetable [label="manages"];
+    ConstraintValidator -> SparseOccupancyMatrix [label="builds"];
+
+    AITimetableService -> AIProvider [label="primary & fallback"];
+    AITimetableService -> ConstraintValidator [label="validates"];
+    AITimetableService -> SchedulerService [label="3-gate commit"];
+    GeminiAIProvider -> SecretManager [label="redacts"];
+
+    EduSmartzPDFAdapter -> ConstraintValidator [label="audits"];
+    JSONTimetableRepository -> ConstraintValidator [label="APPROVED guard"];
+    SQLiteTimetableRepository -> ConstraintValidator [label="APPROVED guard"];
+}

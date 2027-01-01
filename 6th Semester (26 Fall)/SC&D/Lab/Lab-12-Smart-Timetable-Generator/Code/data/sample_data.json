@@ -1,0 +1,599 @@
+{
+  "schema_version": "1.0",
+  "dataset": {
+    "schema_version": "1.0",
+    "working_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "policy": {
+      "strict_lecture_room_separation": false,
+      "avoid_friday_jummah": true,
+      "jummah_start": "12:30",
+      "jummah_end": "14:25",
+      "treat_placeholder_faculty_as_warning": true,
+      "term_type": "Fall"
+    },
+    "sections": [
+      {
+        "section_id": "SEC-A",
+        "name": "BS-SE Sem VI A",
+        "size": 40,
+        "program": "BS Software Engineering",
+        "semester": "VI",
+        "batch": "24SP"
+      },
+      {
+        "section_id": "SEC-B",
+        "name": "BS-SE Sem VI B",
+        "size": 35,
+        "program": "BS Software Engineering",
+        "semester": "VI",
+        "batch": "24SP"
+      }
+    ],
+    "classrooms": [
+      {
+        "room_id": "R-201",
+        "capacity": 50,
+        "room_type": "lecture",
+        "name": "Room 201",
+        "building": "UIT City Campus"
+      },
+      {
+        "room_id": "R-202",
+        "capacity": 45,
+        "room_type": "lecture",
+        "name": "Room 202",
+        "building": "UIT City Campus"
+      },
+      {
+        "room_id": "R-203",
+        "capacity": 55,
+        "room_type": "lecture",
+        "name": "Room 203",
+        "building": "UIT City Campus"
+      },
+      {
+        "room_id": "CL-I",
+        "capacity": 72,
+        "room_type": "computer_lab",
+        "name": "Computing Lab-1",
+        "building": "UIT City Campus"
+      },
+      {
+        "room_id": "CL-II",
+        "capacity": 50,
+        "room_type": "computer_lab",
+        "name": "Computing Lab-2",
+        "building": "UIT City Campus"
+      }
+    ],
+    "instructors": [
+      {
+        "instructor_id": "INST-1",
+        "name": "Engr. Usman Waheed",
+        "available_slot_ids": [
+          "MON_0900",
+          "MON_1000",
+          "MON_1100",
+          "MON_1200",
+          "MON_1400",
+          "TUE_0900",
+          "TUE_1000",
+          "TUE_1100",
+          "TUE_1200",
+          "TUE_1400",
+          "WED_0900",
+          "WED_1000",
+          "WED_1100",
+          "WED_1200",
+          "WED_1400",
+          "THU_0900",
+          "THU_1000",
+          "THU_1100",
+          "THU_1200",
+          "THU_1400",
+          "FRI_0900",
+          "FRI_1000",
+          "FRI_1100",
+          "FRI_1200",
+          "FRI_1400"
+        ],
+        "initials": "UW.",
+        "department": "Computer Science",
+        "preferred_slot_ids": [
+          "MON_0900",
+          "TUE_0900",
+          "WED_0900",
+          "THU_0900",
+          "FRI_0900"
+        ],
+        "is_placeholder": false
+      },
+      {
+        "instructor_id": "INST-2",
+        "name": "Mr. Talha Ahmed",
+        "available_slot_ids": [
+          "MON_0900",
+          "MON_1000",
+          "MON_1100",
+          "MON_1200",
+          "MON_1400",
+          "TUE_0900",
+          "TUE_1000",
+          "TUE_1100",
+          "TUE_1200",
+          "TUE_1400",
+          "WED_0900",
+          "WED_1000",
+          "WED_1100",
+          "WED_1200",
+          "WED_1400",
+          "THU_0900",
+          "THU_1000",
+          "THU_1100",
+          "THU_1200",
+          "THU_1400",
+          "FRI_0900",
+          "FRI_1000",
+          "FRI_1100",
+          "FRI_1200",
+          "FRI_1400"
+        ],
+        "initials": "TAH",
+        "department": "Computer Science",
+        "preferred_slot_ids": [
+          "MON_0900",
+          "TUE_0900",
+          "WED_0900",
+          "THU_0900",
+          "FRI_0900"
+        ],
+        "is_placeholder": false
+      },
+      {
+        "instructor_id": "INST-3",
+        "name": "Engr. Dr. Fauzan Saeed",
+        "available_slot_ids": [
+          "MON_0900",
+          "MON_1000",
+          "MON_1100",
+          "MON_1200",
+          "MON_1400",
+          "TUE_0900",
+          "TUE_1000",
+          "TUE_1100",
+          "TUE_1200",
+          "TUE_1400",
+          "WED_0900",
+          "WED_1000",
+          "WED_1100",
+          "WED_1200",
+          "WED_1400",
+          "THU_0900",
+          "THU_1000",
+          "THU_1100",
+          "THU_1200",
+          "THU_1400",
+          "FRI_0900",
+          "FRI_1000",
+          "FRI_1100",
+          "FRI_1200",
+          "FRI_1400"
+        ],
+        "initials": "FS.",
+        "department": "Computer Science",
+        "preferred_slot_ids": [
+          "MON_0900",
+          "TUE_0900",
+          "WED_0900",
+          "THU_0900",
+          "FRI_0900"
+        ],
+        "is_placeholder": false
+      },
+      {
+        "instructor_id": "INST-4",
+        "name": "Dr. Shaukat Wasi",
+        "available_slot_ids": [
+          "MON_0900",
+          "MON_1000",
+          "MON_1100",
+          "MON_1200",
+          "MON_1400",
+          "TUE_0900",
+          "TUE_1000",
+          "TUE_1100",
+          "TUE_1200",
+          "TUE_1400",
+          "WED_0900",
+          "WED_1000",
+          "WED_1100",
+          "WED_1200",
+          "WED_1400",
+          "THU_0900",
+          "THU_1000",
+          "THU_1100",
+          "THU_1200",
+          "THU_1400",
+          "FRI_0900",
+          "FRI_1000",
+          "FRI_1100",
+          "FRI_1200",
+          "FRI_1400"
+        ],
+        "initials": "817",
+        "department": "Computer Science",
+        "preferred_slot_ids": [
+          "MON_0900",
+          "TUE_0900",
+          "WED_0900",
+          "THU_0900",
+          "FRI_0900"
+        ],
+        "is_placeholder": false
+      }
+    ],
+    "time_slots": [
+      {
+        "slot_id": "MON_0900",
+        "day": "Monday",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "MON_1000",
+        "day": "Monday",
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "MON_1100",
+        "day": "Monday",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "MON_1200",
+        "day": "Monday",
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "MON_1400",
+        "day": "Monday",
+        "start_time": "14:00",
+        "end_time": "15:00",
+        "is_lab_slot": true
+      },
+      {
+        "slot_id": "TUE_0900",
+        "day": "Tuesday",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "TUE_1000",
+        "day": "Tuesday",
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "TUE_1100",
+        "day": "Tuesday",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "TUE_1200",
+        "day": "Tuesday",
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "TUE_1400",
+        "day": "Tuesday",
+        "start_time": "14:00",
+        "end_time": "15:00",
+        "is_lab_slot": true
+      },
+      {
+        "slot_id": "WED_0900",
+        "day": "Wednesday",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "WED_1000",
+        "day": "Wednesday",
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "WED_1100",
+        "day": "Wednesday",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "WED_1200",
+        "day": "Wednesday",
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "WED_1400",
+        "day": "Wednesday",
+        "start_time": "14:00",
+        "end_time": "15:00",
+        "is_lab_slot": true
+      },
+      {
+        "slot_id": "THU_0900",
+        "day": "Thursday",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "THU_1000",
+        "day": "Thursday",
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "THU_1100",
+        "day": "Thursday",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "THU_1200",
+        "day": "Thursday",
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "THU_1400",
+        "day": "Thursday",
+        "start_time": "14:00",
+        "end_time": "15:00",
+        "is_lab_slot": true
+      },
+      {
+        "slot_id": "FRI_0900",
+        "day": "Friday",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "FRI_1000",
+        "day": "Friday",
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "FRI_1100",
+        "day": "Friday",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "FRI_1200",
+        "day": "Friday",
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "is_lab_slot": false
+      },
+      {
+        "slot_id": "FRI_1400",
+        "day": "Friday",
+        "start_time": "14:00",
+        "end_time": "15:00",
+        "is_lab_slot": true
+      }
+    ],
+    "courses": [
+      {
+        "course_id": "CSE-301",
+        "title": "Software Construction & Development",
+        "instructor_id": "INST-1",
+        "section_id": "SEC-A",
+        "weekly_sessions": 3,
+        "requires_lab": false,
+        "theory_credits": 3,
+        "lab_credits": 0,
+        "session_duration_minutes": 60
+      },
+      {
+        "course_id": "CSE-301L",
+        "title": "Software Construction & Development Lab",
+        "instructor_id": "INST-2",
+        "section_id": "SEC-A",
+        "weekly_sessions": 1,
+        "requires_lab": true,
+        "theory_credits": 0,
+        "lab_credits": 1,
+        "session_duration_minutes": 60
+      },
+      {
+        "course_id": "CNS-302",
+        "title": "Information Security",
+        "instructor_id": "INST-3",
+        "section_id": "SEC-A",
+        "weekly_sessions": 3,
+        "requires_lab": false,
+        "theory_credits": 3,
+        "lab_credits": 0,
+        "session_duration_minutes": 60
+      },
+      {
+        "course_id": "CSC-302",
+        "title": "Parallel & Distributed Computing",
+        "instructor_id": "INST-4",
+        "section_id": "SEC-B",
+        "weekly_sessions": 3,
+        "requires_lab": false,
+        "theory_credits": 3,
+        "lab_credits": 0,
+        "session_duration_minutes": 60
+      },
+      {
+        "course_id": "CSC-302L",
+        "title": "Parallel & Distributed Computing Lab",
+        "instructor_id": "INST-2",
+        "section_id": "SEC-B",
+        "weekly_sessions": 1,
+        "requires_lab": true,
+        "theory_credits": 0,
+        "lab_credits": 1,
+        "session_duration_minutes": 60
+      },
+      {
+        "course_id": "MSC-203",
+        "title": "Principles of Management",
+        "instructor_id": "INST-1",
+        "section_id": "SEC-B",
+        "weekly_sessions": 2,
+        "requires_lab": false,
+        "theory_credits": 2,
+        "lab_credits": 0,
+        "session_duration_minutes": 60
+      }
+    ]
+  },
+  "timetable": {
+    "timetable_id": "tt-sample-baseline",
+    "entries": [
+      {
+        "entry_id": "GEN-CNS-302-1-1",
+        "course_id": "CNS-302",
+        "instructor_id": "INST-3",
+        "room_id": "R-202",
+        "section_id": "SEC-A",
+        "slot_id": "WED_0900"
+      },
+      {
+        "entry_id": "GEN-CNS-302-2-2",
+        "course_id": "CNS-302",
+        "instructor_id": "INST-3",
+        "room_id": "R-202",
+        "section_id": "SEC-A",
+        "slot_id": "FRI_0900"
+      },
+      {
+        "entry_id": "GEN-CNS-302-3-3",
+        "course_id": "CNS-302",
+        "instructor_id": "INST-3",
+        "room_id": "R-202",
+        "section_id": "SEC-A",
+        "slot_id": "FRI_1100"
+      },
+      {
+        "entry_id": "GEN-CSC-302-1-4",
+        "course_id": "CSC-302",
+        "instructor_id": "INST-4",
+        "room_id": "R-201",
+        "section_id": "SEC-B",
+        "slot_id": "THU_0900"
+      },
+      {
+        "entry_id": "GEN-CSC-302-2-5",
+        "course_id": "CSC-302",
+        "instructor_id": "INST-4",
+        "room_id": "R-201",
+        "section_id": "SEC-B",
+        "slot_id": "FRI_1100"
+      },
+      {
+        "entry_id": "GEN-CSC-302-3-6",
+        "course_id": "CSC-302",
+        "instructor_id": "INST-4",
+        "room_id": "R-202",
+        "section_id": "SEC-B",
+        "slot_id": "FRI_1200"
+      },
+      {
+        "entry_id": "GEN-CSC-302L-1-7",
+        "course_id": "CSC-302L",
+        "instructor_id": "INST-2",
+        "room_id": "CL-II",
+        "section_id": "SEC-B",
+        "slot_id": "MON_1400"
+      },
+      {
+        "entry_id": "GEN-CSE-301-1-8",
+        "course_id": "CSE-301",
+        "instructor_id": "INST-1",
+        "room_id": "R-202",
+        "section_id": "SEC-A",
+        "slot_id": "MON_0900"
+      },
+      {
+        "entry_id": "GEN-CSE-301-2-9",
+        "course_id": "CSE-301",
+        "instructor_id": "INST-1",
+        "room_id": "R-202",
+        "section_id": "SEC-A",
+        "slot_id": "TUE_0900"
+      },
+      {
+        "entry_id": "GEN-CSE-301-3-10",
+        "course_id": "CSE-301",
+        "instructor_id": "INST-1",
+        "room_id": "R-202",
+        "section_id": "SEC-A",
+        "slot_id": "THU_0900"
+      },
+      {
+        "entry_id": "GEN-CSE-301L-1-11",
+        "course_id": "CSE-301L",
+        "instructor_id": "INST-2",
+        "room_id": "CL-II",
+        "section_id": "SEC-A",
+        "slot_id": "TUE_1400"
+      },
+      {
+        "entry_id": "GEN-MSC-203-1-12",
+        "course_id": "MSC-203",
+        "instructor_id": "INST-1",
+        "room_id": "R-201",
+        "section_id": "SEC-B",
+        "slot_id": "FRI_0900"
+      },
+      {
+        "entry_id": "GEN-MSC-203-2-13",
+        "course_id": "MSC-203",
+        "instructor_id": "INST-1",
+        "room_id": "R-202",
+        "section_id": "SEC-B",
+        "slot_id": "FRI_1000"
+      }
+    ],
+    "status": "approved",
+    "term": "Fall 2026",
+    "metadata": {}
+  }
+}

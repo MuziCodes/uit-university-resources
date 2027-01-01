@@ -1,0 +1,64 @@
+[project]
+name = "uit-smart-timetable-generator"
+version = "1.0.0"
+description = "UIT University CSE-301 Lab 12 Smart University Timetable Generator (PySide6 Desktop + Deterministic CSP Engine + Validated AI Assistant)"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6-Essentials>=6.8.0,<7.0.0",
+    "pdfplumber>=0.11.0",
+    "pypdf>=5.0.0",
+    "reportlab>=4.2.0",
+    "python-docx>=1.1.0",
+    "pillow>=10.4.0",
+    "graphviz>=0.20.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-qt>=4.4.0",
+    "pyinstaller>=6.10.0",
+    "flake8>=7.0.0",
+    "mypy>=1.14.0",
+    "bandit>=1.8.0",
+]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+pythonpath = ["."]
+python_files = ["test_*.py"]
+qt_api = "pyside6"
+addopts = "-ra"
+
+[tool.mypy]
+python_version = "3.12"
+mypy_path = "."
+explicit_package_bases = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+disallow_any_generics = true
+implicit_optional = false
+strict_equality = true
+warn_return_any = true
+warn_redundant_casts = true
+warn_unreachable = true
+warn_unused_ignores = true
+warn_unused_configs = false
+pretty = true
+exclude = ["^build/", "^dist/", "^\\.venv/", "^resources/", "^handoff/"]
+
+[[tool.mypy.overrides]]
+module = [
+    "reportlab.*",
+    "graphviz.*",
+    "openpyxl.*",
+    "pandas.*",
+]
+ignore_missing_imports = true
+
+[tool.bandit]
+targets = ["src"]
+exclude_dirs = ["tests", "tests_e2e", "resources", "handoff", "build", "dist", ".venv"]
+skips = []

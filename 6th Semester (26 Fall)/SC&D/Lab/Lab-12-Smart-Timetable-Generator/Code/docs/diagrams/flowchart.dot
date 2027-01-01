@@ -1,0 +1,78 @@
+digraph ApplicationFlowchart {
+    graph [
+        label="UIT Smart University Timetable Generator — Scheduling, Validation & AI 3-Gate Flowchart"
+        labelloc="t"
+        fontsize=18
+        fontname="Helvetica"
+        rankdir=TB
+        pad="0.4"
+        nodesep="0.45"
+        ranksep="0.55"
+        bgcolor="#FFFFFF"
+    ];
+    node [fontname="Helvetica", fontsize=11, style=filled, fillcolor="#FFFFFF", color="#0851A0"];
+    edge [fontname="Helvetica", fontsize=10, color="#3F4254"];
+
+    start [label="Start Application\n(GUI src.main / CLI src.cli)", shape=oval, fillcolor="#0851A0", fontcolor="#FFFFFF"];
+    load_data [label="Load Seed JSON, SQLite,\nUIT eDU SMARTZ PDF, or\nCreate Entities via CRUD", shape=box, style="rounded,filled", fillcolor="#EEF2FF"];
+    validate_refs [label="Validate Entity Types &\nDataset Referential Integrity", shape=diamond, fillcolor="#FEF3C7", color="#C89B3C"];
+    ref_error [label="Reject Input\n(Raise TimetableError / Exit 2-3)", shape=box, style="rounded,filled", fillcolor="#FFE4E6", color="#890C25"];
+
+    choose_mode [label="Select Workflow Mode", shape=diamond, fillcolor="#E0F2FE"];
+
+    // Branch A: Auto Generate
+    run_csp [label="Run SchedulingStrategy\n(CSP MRV+FC / Greedy / SA)", shape=box, style="rounded,filled", fillcolor="#E0F2FE"];
+    csp_ok [label="All Sessions Scheduled\nwith Zero Hard Conflicts?", shape=diamond, fillcolor="#FEF3C7", color="#C89B3C"];
+    csp_fail [label="Set Status = INVALID\nReport unscheduled_course_ids\n& Blocking Diagnostics", shape=box, style="rounded,filled", fillcolor="#FFE4E6", color="#890C25"];
+    csp_pass [label="Set Status = DRAFT\nCompute SoftMetrics\nNotify Observers", shape=box, style="rounded,filled", fillcolor="#DCFCE7", color="#15803D"];
+
+    // Branch B: Manual Edit
+    manual_edit [label="Propose Manual Edit\n(Slot / Room / Instructor)\non Timetable.clone()", shape=box, style="rounded,filled", fillcolor="#E0F2FE"];
+    edit_valid [label="ConstraintValidator\n(C-01..C-06, C-REF, C-DUP)\nZero ERRORs?", shape=diamond, fillcolor="#FEF3C7", color="#C89B3C"];
+    edit_reject [label="Raise ValidationError\nActive / Approved Timetable\n100% Untouched", shape=box, style="rounded,filled", fillcolor="#FFE4E6", color="#890C25"];
+    edit_commit [label="Execute Command via\nTimetableUndoRedo\nNotify Observers", shape=box, style="rounded,filled", fillcolor="#DCFCE7", color="#15803D"];
+
+    // Branch C: AI Assistant 3-Gate Flow
+    ai_request [label="AI Request\n(NL Edit / AI Generate / AI Optimize)", shape=box, style="rounded,filled", fillcolor="#F3E8FF", color="#7E22CE"];
+    ai_provider [label="GeminiAIProvider (x-goog-api-key,\n4-Model Fallback) OR Offline\nLocalDeterministicAIProvider", shape=box, style="rounded,filled", fillcolor="#F3E8FF", color="#7E22CE"];
+    ai_preview [label="Gate 0: Apply to Timetable.clone()\nRun ConstraintValidator & SoftMetrics\nRender AIReviewResult Diff", shape=box, style="rounded,filled", fillcolor="#FEF3C7", color="#C89B3C"];
+    ai_gate12 [label="Gate 1: User Confirmed?\nAND\nGate 2: review.is_valid == True?", shape=diamond, fillcolor="#FEF3C7", color="#C89B3C"];
+    ai_gate3 [label="Gate 3: Fresh Re-Validation\non Current Timetable.clone()\nZero ERRORs?", shape=diamond, fillcolor="#FEF3C7", color="#C89B3C"];
+    ai_reject [label="Refuse Apply (ValidationError)\nActive / Approved Schedule\nUntouched", shape=box, style="rounded,filled", fillcolor="#FFE4E6", color="#890C25"];
+    ai_commit [label="Commit via SchedulerService\n(Undoable Command)", shape=box, style="rounded,filled", fillcolor="#DCFCE7", color="#15803D"];
+
+    // Approve, Save, Export
+    approve_check [label="Approve Timetable?\nConstraintValidator.is_valid()\n== True?", shape=diamond, fillcolor="#FEF3C7", color="#C89B3C"];
+    save_export [label="Atomic Save (os.replace JSON /\nSQLite Transaction) &\nExport CSV / UIT PDF", shape=box, style="rounded,filled", fillcolor="#DCFCE7", color="#15803D"];
+    end_node [label="Done (Exit 0)", shape=oval, fillcolor="#06366B", fontcolor="#FFFFFF"];
+
+    // Edges
+    start -> load_data -> validate_refs;
+    validate_refs -> ref_error [label="Invalid"];
+    validate_refs -> choose_mode [label="Valid"];
+
+    choose_mode -> run_csp [label="Generate"];
+    run_csp -> csp_ok;
+    csp_ok -> csp_fail [label="No"];
+    csp_ok -> csp_pass [label="Yes"];
+
+    choose_mode -> manual_edit [label="Manual Edit"];
+    manual_edit -> edit_valid;
+    edit_valid -> edit_reject [label="No"];
+    edit_valid -> edit_commit [label="Yes"];
+
+    choose_mode -> ai_request [label="AI Assist"];
+    ai_request -> ai_provider -> ai_preview -> ai_gate12;
+    ai_gate12 -> ai_reject [label="No"];
+    ai_gate12 -> ai_gate3 [label="Yes"];
+    ai_gate3 -> ai_reject [label="Stale / Invalid"];
+    ai_gate3 -> ai_commit [label="Valid"];
+
+    csp_pass -> approve_check;
+    edit_commit -> approve_check;
+    ai_commit -> approve_check;
+
+    approve_check -> edit_reject [label="Invalid State"];
+    approve_check -> save_export [label="Valid / Draft"];
+    save_export -> end_node;
+}

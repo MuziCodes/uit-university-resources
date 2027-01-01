@@ -1,0 +1,115 @@
+digraph UseCaseDiagram {
+    graph [
+        label="UIT Smart University Timetable Generator — Use Case Diagram (Lab 12)"
+        labelloc="t"
+        fontsize=18
+        fontname="Helvetica"
+        rankdir=LR
+        pad="0.4"
+        nodesep="0.45"
+        ranksep="0.9"
+        bgcolor="#FFFFFF"
+    ];
+    node [fontname="Helvetica", fontsize=11];
+    edge [fontname="Helvetica", fontsize=9, color="#3F4254"];
+
+    // Primary Actors (Left)
+    subgraph cluster_actors_left {
+        label="Primary Actors";
+        style=dashed;
+        color="#CBD5E1";
+        coordinator [label="Academic\nCoordinator", shape=box, style="rounded,filled", fillcolor="#0851A0", fontcolor="#FFFFFF", penwidth=1.5];
+        chair [label="Department\nChair", shape=box, style="rounded,filled", fillcolor="#06366B", fontcolor="#FFFFFF", penwidth=1.5];
+    }
+
+    // System Boundary
+    subgraph cluster_system {
+        label="UIT Smart University Timetable Generator (PySide6 + CLI)";
+        labelloc="t";
+        labeljust="c";
+        margin=24;
+        style="rounded,filled";
+        fillcolor="#F8FAFC";
+        color="#0851A0";
+        penwidth=2;
+
+        // Data Management
+        uc_courses [label="UC-01: Manage Courses\n(FR-01)", shape=ellipse, style=filled, fillcolor="#EEF2FF", color="#0851A0"];
+        uc_instructors [label="UC-02: Manage Instructors\n& Availability (FR-02)", shape=ellipse, style=filled, fillcolor="#EEF2FF", color="#0851A0"];
+        uc_rooms [label="UC-03: Manage Classrooms\n& Labs (FR-03)", shape=ellipse, style=filled, fillcolor="#EEF2FF", color="#0851A0"];
+        uc_sections [label="UC-04: Manage Student\nSections (FR-10)", shape=ellipse, style=filled, fillcolor="#EEF2FF", color="#0851A0"];
+        uc_slots [label="UC-05: Configure Working\nDays, Slots & Policy (FR-04)", shape=ellipse, style=filled, fillcolor="#EEF2FF", color="#0851A0"];
+
+        // Scheduling & Editing
+        uc_generate [label="UC-06: Generate Timetable\n(CSP / Greedy / SA) (FR-05)", shape=ellipse, style=filled, fillcolor="#E0F2FE", color="#0851A0"];
+        uc_view [label="UC-07: View & Filter\nWeekly Grid (FR-06)", shape=ellipse, style=filled, fillcolor="#E0F2FE", color="#0851A0"];
+        uc_edit [label="UC-08: Manual Edit &\nUndo / Redo (FR-07)", shape=ellipse, style=filled, fillcolor="#E0F2FE", color="#0851A0"];
+        uc_validate [label="UC-09: Deterministic\nConstraint Validation (FR-08)", shape=ellipse, style=filled, fillcolor="#FEF3C7", color="#C89B3C"];
+        uc_approve [label="UC-10: Approve Final\nTimetable (FR-08)", shape=ellipse, style=filled, fillcolor="#DCFCE7", color="#15803D"];
+
+        // Persistence, Export & Import
+        uc_save_load [label="UC-11: Save / Load\nJSON & SQLite (FR-09)", shape=ellipse, style=filled, fillcolor="#F1F5F9", color="#475569"];
+        uc_export [label="UC-12: Export CSV &\nUIT PDF (FR-09)", shape=ellipse, style=filled, fillcolor="#F1F5F9", color="#475569"];
+        uc_import_pdf [label="UC-13: Import eDU SMARTZ\nUIT PDFs (FR-11)", shape=ellipse, style=filled, fillcolor="#F1F5F9", color="#475569"];
+
+        // AI Assistant & Settings
+        uc_ai_nl [label="UC-14: AI Natural-Language\nEdit Proposal (FR-11)", shape=ellipse, style=filled, fillcolor="#F3E8FF", color="#7E22CE"];
+        uc_ai_gen_opt [label="UC-15: AI Generate &\nSoft Optimization (FR-11)", shape=ellipse, style=filled, fillcolor="#F3E8FF", color="#7E22CE"];
+        uc_ai_confirm [label="UC-16: Preview Diff &\nConfirm AI Apply", shape=ellipse, style=filled, fillcolor="#DCFCE7", color="#15803D"];
+        uc_secrets [label="UC-17: Configure Masked\nAPI Key & Offline Mode", shape=ellipse, style=filled, fillcolor="#FFE4E6", color="#890C25"];
+    }
+
+    // Secondary Actors / External Systems (Right)
+    subgraph cluster_actors_right {
+        label="External Systems & Consumers";
+        style=dashed;
+        color="#CBD5E1";
+        gemini [label="Google Gemini\nREST API\n(x-goog-api-key)", shape=box, style="rounded,filled", fillcolor="#7E22CE", fontcolor="#FFFFFF"];
+        local_ai [label="Offline Local\nDeterministic AI", shape=box, style="rounded,filled", fillcolor="#475569", fontcolor="#FFFFFF"];
+        edusmartz [label="UIT eDU SMARTZ\nPDF Archive", shape=box, style="rounded,filled", fillcolor="#890C25", fontcolor="#FFFFFF"];
+        consumers [label="Faculty & Student\nSections", shape=box, style="rounded,filled", fillcolor="#1BC5BD", fontcolor="#181C32"];
+    }
+
+    // Coordinator Associations
+    coordinator -> uc_courses;
+    coordinator -> uc_instructors;
+    coordinator -> uc_rooms;
+    coordinator -> uc_sections;
+    coordinator -> uc_slots;
+    coordinator -> uc_generate;
+    coordinator -> uc_view;
+    coordinator -> uc_edit;
+    coordinator -> uc_approve;
+    coordinator -> uc_save_load;
+    coordinator -> uc_export;
+    coordinator -> uc_import_pdf;
+    coordinator -> uc_ai_nl;
+    coordinator -> uc_ai_gen_opt;
+    coordinator -> uc_ai_confirm;
+    coordinator -> uc_secrets;
+
+    // Department Chair Associations
+    chair -> uc_view;
+    chair -> uc_approve;
+    chair -> uc_export;
+
+    // Include / Extend Relationships
+    uc_generate -> uc_validate [label="<<include>>", style=dashed, color="#0851A0"];
+    uc_edit -> uc_validate [label="<<include>>", style=dashed, color="#0851A0"];
+    uc_approve -> uc_validate [label="<<include>>", style=dashed, color="#0851A0"];
+    uc_import_pdf -> uc_validate [label="<<include>>", style=dashed, color="#0851A0"];
+    uc_ai_nl -> uc_validate [label="<<include>>", style=dashed, color="#7E22CE"];
+    uc_ai_gen_opt -> uc_validate [label="<<include>>", style=dashed, color="#7E22CE"];
+    uc_ai_confirm -> uc_validate [label="<<include>>\n(3-Gate Re-Check)", style=dashed, color="#15803D"];
+    uc_ai_nl -> uc_ai_confirm [label="<<extend>>", style=dotted, color="#7E22CE"];
+    uc_ai_gen_opt -> uc_ai_confirm [label="<<extend>>", style=dotted, color="#7E22CE"];
+
+    // External System Links
+    uc_ai_nl -> gemini [label="HTTPS Header Auth", dir=both];
+    uc_ai_gen_opt -> gemini [label="4-Model Fallback", dir=both];
+    uc_ai_nl -> local_ai [label="Offline Fallback", style=dashed];
+    uc_ai_gen_opt -> local_ai [label="Offline Fallback", style=dashed];
+    uc_import_pdf -> edusmartz [label="Reads PDFs", dir=back];
+    uc_export -> consumers [label="CSV / UIT PDF"];
+    uc_view -> consumers [label="Filtered Views", constraint=false];
+}

@@ -1,0 +1,27 @@
+# =============================================================================
+# UIT Smart University Timetable Generator — Cross-Platform Runtime Dependencies
+# Verified on Python 3.12 (Windows 10/11 win_amd64 & Ubuntu 24.04 x86_64)
+# =============================================================================
+
+# Native Desktop GUI (Qt 6 Essentials — avoids full PySide6 WebEngine bloat)
+PySide6-Essentials>=6.8.0,<7.0.0
+
+# PDF Import (UIT e-du Smartz Timetables), PDF Export & Document Tooling
+pdfplumber>=0.11.0
+pypdf>=5.0.0
+reportlab>=4.2.0
+python-docx>=1.1.0
+pillow>=10.4.0
+graphviz>=0.20.0
+
+# =============================================================================
+# Development, Testing, Static Analysis & Windows Packaging Dependencies
+# Install with: pip install pytest pytest-qt pyinstaller flake8 mypy bandit
+# (Also declared under [project.optional-dependencies].dev in pyproject.toml)
+# =============================================================================
+# pytest>=8.0.0
+# pytest-qt>=4.4.0
+# pyinstaller>=6.10.0
+# flake8>=7.0.0
+# mypy>=1.14.0
+# bandit>=1.8.0
